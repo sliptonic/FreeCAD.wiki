@@ -8,20 +8,20 @@ Here I'll dump some thoughts about future development of Path.  Mostly this is j
 
 
 
-## The Project Node:  
-'Project' is misleading and an overused term.  Need something more specific to describe what this is.
+## The _Project_ Node:  
+'Project' is misleading and an overused term.  Need something more specific to describe what this is. 'cnctask', 'setup', 'job', 'procedure' are possibilities.  Fusion360 uses the term 'setup'.  This is good because a single part might require multiple setups if different faces are being milled.
 
-It should be possible to create multiple projects in a single FreeCAD file.  
+It should be possible to create multiple _projects_ in a single FreeCAD file.  
 
-The project should have a 1:1 relationship with the thing being worked on (base geometry).  
+The _project_ should have a 1:1 relationship with the thing being worked on (base geometry).  
 
-The project should have a 1:1 relationship with a stock object
+The _project_ should have a 1:1 relationship with a stock object
 
 
 ## The Stock object:
 This should just be another solid or a copy of that solid.  When used as a Path stock, the visibility should change to be mostly transparent so the base object and paths can be seen.
 
-It should be optional
+It should be optional.  By default, the stock object is derived from the base object bounding box. 
 
 It should have orientation aligned to machine coordinate system
 

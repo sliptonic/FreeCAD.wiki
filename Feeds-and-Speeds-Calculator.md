@@ -32,13 +32,13 @@ Or
     just a ranked list of query objects if no solution is possible.  
 
 Query objects would be things like:  
-Tell me about your machine?
-Tell me about your material?
-Tell me about your tool?
-Tell me about your coolant...
-What's more important, finish or speed?
-How important is tool life?
-etc.
+* Tell me about your machine?
+* Tell me about your material?
+* Tell me about your tool?
+* Tell me about your coolant...
+* What's more important, finish or speed?
+* How important is tool life?
+* etc.
 
 The more you tell the solver, the more sophisticated the answer becomes.
 

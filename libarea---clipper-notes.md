@@ -1,4 +1,3 @@
-1. "ClipperLib subject fill type.  See https://goo.gl/5pYQQP
 1. "ClipperLib clip fill type.  See https://goo.gl/5pYQQP
 1. "Simplify polygons after operation. See https://goo.gl/Mh9XK1
 1. "Clean polygon smaller than this distance. See https://goo.gl/jox3JY

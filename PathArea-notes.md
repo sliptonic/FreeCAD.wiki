@@ -1,38 +1,54 @@
-# threads
-* [thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
-* [thread](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083)
+# Background
 
-* [original pr](https://github.com/FreeCAD/FreeCAD/pull/460)
+## threads and links
+* [Primary Discussion thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
+* [older.  Some info](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083)
 
+* [original pull Request](https://github.com/FreeCAD/FreeCAD/pull/460)
 
-`# This is the profiling job`
-`import Path`
-`profile = Path.Area(Offset=1,SectionCount=-1)`
-`profile.add(workpiece.Shape)`
-`Path.show(Path.fromShapes(profile.getShape()))`
+* [ClipperLib docs](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/_Body.htm)
+# clipper docs
+[types of booleans](https://goo.gl/Gj8RUu)
 
-`# This is the pocketing job`
-`import Path`
-`pocket = Path.Area(PocketMode=4,SectionCount=-1)`
-`pocket.add((workpiece.Shape,model.Shape),op=1)`
-`Path.show(Path.fromShapes(pocket.getShape()))`
+[fill type](https://goo.gl/5pYQQP)
 
+[simplify pologons](https://goo.gl/Mh9XK1)  
 
-clipper docs
-types of booleans:  https://goo.gl/Gj8RUu
-fill type:  https://goo.gl/5pYQQP
-simplify pologons https://goo.gl/Mh9XK1  
-distance: https://goo.gl/jox3JY
-ClipperOffset end type. See https://goo.gl/tj7gkX
-Round joint precision. If =0, it defaults to Accuracy. \nSee https://goo.gl/4odfQh"
-Miter limit for joint type Miter. See https://goo.gl/K8xX9h
+[distance](https://goo.gl/jox3JY)
+
+[ClipperOffset end type](https://goo.gl/tj7gkX)
+
+[Round joint precision](https://goo.gl/4odfQh)
+
+[Miter limit for joint type Miter](https://goo.gl/K8xX9h)
 
 
-Params helper
+# Simple Samples
+
+~~~
+# This is the profiling job
+import Path
+profile = Path.Area(Offset=1,SectionCount=-1)
+profile.add(workpiece.Shape)
+Path.show(Path.fromShapes(profile.getShape()))
+~~~
+
+~~~
+# This is the pocketing job
+import Path
+pocket = Path.Area(PocketMode=4,SectionCount=-1)
+pocket.add((workpiece.Shape,model.Shape),op=1)
+Path.show(Path.fromShapes(pocket.getShape()))
+~~~
 
 
-Logging
+# Params helper
 
+
+# Logging
+
+
+# Path Area
 
 ## fill type.
 See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\

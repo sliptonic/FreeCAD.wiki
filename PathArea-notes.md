@@ -1,22 +1,21 @@
 threads
-https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7
-https://forum.freecadweb.org/viewtopic.php?f=17&t=20083
-https://github.com/FreeCAD/FreeCAD/pull/460
+[thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
+[thread](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083)
 
-look in AreaParams.h
+[original pr](https://github.com/FreeCAD/FreeCAD/pull/460)
 
 
 
 import Path
 # This is the profiling job
-profile = Path.Area(Offset=1,SectionCount=-1)
-profile.add(workpiece.Shape)
-Path.show(Path.fromShapes(profile.getShape()))
+`profile = Path.Area(Offset=1,SectionCount=-1)`
+`profile.add(workpiece.Shape)`
+`Path.show(Path.fromShapes(profile.getShape()))`
 
 # This is the pocketing job
-pocket = Path.Area(PocketMode=4,SectionCount=-1)
-pocket.add((workpiece.Shape,model.Shape),op=1)
-Path.show(Path.fromShapes(pocket.getShape()))
+`pocket = Path.Area(PocketMode=4,SectionCount=-1)`
+`pocket.add((workpiece.Shape,model.Shape),op=1)`
+`Path.show(Path.fromShapes(pocket.getShape()))`
 
 
 clipper docs

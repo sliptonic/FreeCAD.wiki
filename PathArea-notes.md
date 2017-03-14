@@ -79,17 +79,26 @@ See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\
 (boolean) 
 
 ### Simplify
-(boolean)        Simplify polygons after operation. See [ref](https://goo.gl/Mh9XK1)
+(boolean)        Simplify polygons after operation.  [ref](https://goo.gl/Mh9XK1)
 
-    ((double,clipper_clean_distance,CleanDistance,0.0,\
-        "Clean polygon smaller than this distance. See https://goo.gl/jox3JY"))\
-    ((double,accuracy,Accuracy,0.01,"Arc fitting accuracy"))\
-    ((double,units,Unit,1.0,"Scaling factor for conversion to inch"))\
-    ((short,min_arc_points,MinArcPoints,4,"Minimum segments for arc discretization"))\
-    ((short,max_arc_points,MaxArcPoints,100,"Maximum segments for arc discretization"))\
-    ((double,clipper_scale,ClipperScale,10000.0,\
-        "ClipperLib operate on intergers. This is the scale factor to convert\n"\
-        "floating points."))
+### clean_distance
+(long)  Clean polygon smaller than this distance. [ref](https://goo.gl/jox3JY)
+
+### accuracy 
+(long)  Arc fitting accuracy
+
+### units
+(long)  Scaling factor for conversion to inch
+
+### min_arc_points
+(int) Minimum segments for arc discretization
+
+### max_arc_points
+(int) Maximum segments for arc discretization
+
+### clipper_scale
+(long) ClipperLib operates on integers. This is the scale factor to convert
+
 
 
 ## Pocket parameters 

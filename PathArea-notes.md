@@ -1,9 +1,8 @@
-threads
-[thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
-[thread](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083)
+# threads
+* [thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
+* [thread](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083)
 
-[original pr](https://github.com/FreeCAD/FreeCAD/pull/460)
-
+* [original pr](https://github.com/FreeCAD/FreeCAD/pull/460)
 
 
 import Path
@@ -73,14 +72,15 @@ See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\
 
 ## libarea algorithm option parameters 
 
-    #tolerance
-(long)  "Point coincidence tolerance"
+###tolerance
+(long)  Point coincidence tolerance
 
-    # fit_arcs
+### fit_arcs
 (boolean) 
 
-    #Simplify
+###Simplify
 (boolean)        Simplify polygons after operation. See [ref](https://goo.gl/Mh9XK1)
+
     ((double,clipper_clean_distance,CleanDistance,0.0,\
         "Clean polygon smaller than this distance. See https://goo.gl/jox3JY"))\
     ((double,accuracy,Accuracy,0.01,"Arc fitting accuracy"))\

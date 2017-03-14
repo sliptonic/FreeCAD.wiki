@@ -72,11 +72,15 @@ See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\
 
 
 ## libarea algorithm option parameters 
-#define AREA_PARAMS_CAREA \
-    ((double,tolerance,Tolerance,Precision::Confusion(),"Point coincidence tolerance"))\
-    AREA_PARAMS_FIT_ARCS \
-    ((bool,clipper_simple,Simplify,false,\
-        "Simplify polygons after operation. See https://goo.gl/Mh9XK1"))\
+
+    #tolerance
+(long)  "Point coincidence tolerance"
+
+    # fit_arcs
+(boolean) 
+
+    #Simplify
+(boolean)        Simplify polygons after operation. See [ref](https://goo.gl/Mh9XK1)
     ((double,clipper_clean_distance,CleanDistance,0.0,\
         "Clean polygon smaller than this distance. See https://goo.gl/jox3JY"))\
     ((double,accuracy,Accuracy,0.01,"Arc fitting accuracy"))\

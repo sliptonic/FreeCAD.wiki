@@ -72,13 +72,13 @@ See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\
 
 ## libarea algorithm option parameters 
 
-###tolerance
+### tolerance
 (long)  Point coincidence tolerance
 
 ### fit_arcs
 (boolean) 
 
-###Simplify
+### Simplify
 (boolean)        Simplify polygons after operation. See [ref](https://goo.gl/Mh9XK1)
 
     ((double,clipper_clean_distance,CleanDistance,0.0,\

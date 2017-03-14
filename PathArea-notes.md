@@ -5,16 +5,17 @@
 * [original pr](https://github.com/FreeCAD/FreeCAD/pull/460)
 
 
-import Path
-# This is the profiling job
-`profile = Path.Area(Offset=1,SectionCount=-1)
- profile.add(workpiece.Shape)
- Path.show(Path.fromShapes(profile.getShape()))`
+`# This is the profiling job`
+`import Path`
+`profile = Path.Area(Offset=1,SectionCount=-1)`
+`profile.add(workpiece.Shape)`
+`Path.show(Path.fromShapes(profile.getShape()))`
 
-# This is the pocketing job
-`pocket = Path.Area(PocketMode=4,SectionCount=-1)
-pocket.add((workpiece.Shape,model.Shape),op=1)
-Path.show(Path.fromShapes(pocket.getShape()))`
+`# This is the pocketing job`
+`import Path`
+`pocket = Path.Area(PocketMode=4,SectionCount=-1)`
+`pocket.add((workpiece.Shape,model.Shape),op=1)`
+`Path.show(Path.fromShapes(pocket.getShape()))`
 
 
 clipper docs

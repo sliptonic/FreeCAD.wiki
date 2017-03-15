@@ -1,15 +1,20 @@
 # Background
+PathArea is a wrapper for libarea.  libArea is an implementation of the clipper lib for polygon offsetting.
+PathArea was written by user Realthunder.
 
 ## threads and links
-* [Primary Discussion thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
-* [older.  Some info](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083)
+Most discussion about the use of PathArea occurs in the [new era thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
 
-* [PR discussion](https://forum.freecadweb.org/viewtopic.php?f=27&t=20083&p=154713&hilit=460#p154713)
+An [older thread](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083) predates it and might have some tidbits.
 
-* [original pull Request](https://github.com/FreeCAD/FreeCAD/pull/460)
+Realthunder also created a [topic for the Pull request](https://forum.freecadweb.org/viewtopic.php?f=27&t=20083&p=154713&hilit=460#p154713) which got some discussion.
 
-* [ClipperLib docs](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/_Body.htm)
-# clipper docs
+The [original pull Request](https://github.com/FreeCAD/FreeCAD/pull/460) on github has some comments.
+
+## Authoritative documentation on ClipperLib 
+
+[Main Site](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/_Body.htm)
+
 [types of booleans](https://goo.gl/Gj8RUu)
 
 [fill type](https://goo.gl/5pYQQP)

@@ -316,4 +316,43 @@ Note that OCC has trouble getting the minimumi bounding box of some solids, part
 those with non-planar surface.
 'Workplane' means relative to workplane.
 
+Section Heights
 
+makeSections( mode=2, heights=[], plane=None):
+Make a list of area holding the sectioned children shapes on given heights
+
+* mode(2): 0=Absolute,1=BoundBox,2=Workplane. Section offset coordinate mode.
+'Absolute' means the absolute Z height to start section.
+'BoundBox' means relative Z height to the bounding box of all the children shape. Only
+positive value is allowed, which specifies the offset below the top Z of the bounding box.
+Note that OCC has trouble getting the minimumi bounding box of some solids, particularly
+those with non-planar surface.
+'Workplane' means relative to workplane.
+
+* heights ([]): a list of section heights, the meaning of the value is determined by 'mode'.
+If not specified, the current SectionCount, and SectionOffset of this Area is used.
+
+* plane (None): optional shape to specify a section plane. If not give, the current workplane
+of this Area is used.
+
+# Sorting Wires
+sortWires(index=-1, count=0, start=Vector(), allow_break=False,  sort_mode=1, min_dist=0.0):
+Returns a tuple (wires,end): sorted wires with minimized travel distance, and the endpoint
+of the wires.
+
+* index (-1): the index of the section. -1 means all sections. No effect on planar shape.
+
+* count (0): the number of sections to return. <=0 means all sections starting from index.
+
+* start (Vector()): a vector specifies the start point.
+
+* sort_mode(1): 0=None,1=2D5,2=3D. Wire sorting mode to optimize travel distance.
+'2D5' explode shapes into wires, and groups the shapes by its plane. The 'start' position
+chooses the first plane to start. The algorithm will then sort within the plane and then
+move on to the next nearest plane.
+'3D' makes no assumption of planarity. The sorting is done across 3D space
+
+
+* min_dist(0.0): minimum distance for the generated new wires. Wires maybe broken if the
+algorithm see fits. Set to zero to disable wire breaking.
+>>> 

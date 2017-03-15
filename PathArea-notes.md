@@ -4,6 +4,8 @@
 * [Primary Discussion thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
 * [older.  Some info](https://forum.freecadweb.org/viewtopic.php?f=17&t=20083)
 
+* [PR discussion](https://forum.freecadweb.org/viewtopic.php?f=27&t=20083&p=154713&hilit=460#p154713)
+
 * [original pull Request](https://github.com/FreeCAD/FreeCAD/pull/460)
 
 * [ClipperLib docs](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/_Body.htm)
@@ -44,9 +46,20 @@ Path.show(Path.fromShapes(pocket.getShape()))
 
 # Params helper
 
+duplicate existing area object with params
+~~~
+new_area = Path.Area(**area.getParams())
+~~~
 
 # Logging
 
+# workplane
+workplane is optional.  If not set, Area will guess and use the top face parallel to XY plane.
+Here's an easy way to set it to the XY plane itself.
+
+~~~
+area.setPlane(Part.makeCircle(10))
+~~~
 
 # Path Area
 
@@ -208,5 +221,99 @@ See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\
         "Break long curves into segments of this length. One use case is for PCB autolevel,\n"\
         "so that more correction points can be inserted"))
 
+
+# Docstring stuff:
+setParam(key=value...): Set algorithm parameters. You can call getParamsDesc() to 
+get a list of supported parameters and their descriptions.
+
+* Tolerance(Precision::Confusion()): Point coincidence tolerance
+
+* FitArcs(true): Enable arc fitting
+
+* Simplify(false): Simplify polygons after operation. See https://goo.gl/Mh9XK1
+
+* CleanDistance(0.0): Clean polygon smaller than this distance. See https://goo.gl/jox3JY
+
+* Accuracy(0.01): Arc fitting accuracy
+
+* Unit(1.0): Scaling factor for conversion to inch
+
+* MinArcPoints(4): Minimum segments for arc discretization
+
+* MaxArcPoints(100): Maximum segments for arc discretization
+
+* ClipperScale(10000.0): ClipperLib operate on intergers. This is the scale factor to convert
+floating points.
+
+* Fill(2): 0=None,1=Face,2=Auto. Fill the output wires to make a face. 
+Auto means make a face if any of the children has a face.
+
+* Coplanar(2): 0=None,1=Check,2=Force. Specifies the way to check coplanar. 'Force' will discard non coplaner shapes,
+but 'Check' only gives warning.
+
+* Reorient(true): Re-orient closed wires in wire only shapes so that inner wires become holes.
+
+* Explode(false): If true, Area will explode the first shape into disconnected open edges, 
+with all curves discretized, so that later operations like 'Difference' 
+behave like wire cutting. Without exploding, 'Difference' in ClipperLib
+behave like face cutting.
+
+* OpenMode(0): 0=None,1=Union,2=Edges. Specify how to handle open wires. 'None' means combin without openeration.
+'Edges' means separate to edges before Union. ClipperLib seems to have an.
+urge to close open wires.
+
+* Deflection(0.01): Deflection for non circular curve discretization. It also also used for
+discretizing circular wires when you 'Explode' the shape for wire operations
+
+* SubjectFill(0): 0=NonZero,1=EvenOdd,2=Positive,3=Negative. ClipperLib subject fill type. 
+See https://goo.gl/5pYQQP
+
+* ClipFill(0): 0=NonZero,1=EvenOdd,2=Positive,3=Negative. ClipperLib clip fill type. 
+See https://goo.gl/5pYQQP
+
+* Offset(0.0): Offset value, positive for expansion, negative for shrinking
+
+* ExtraPass(0): Number of extra offset pass to generate.
+
+* Stepover(0.0): Cutter diameter to step over on each pass. If =0, use Offset
+
+* JoinType(0): 0=Round,1=Square,2=Miter. ClipperOffset join type. 
+See https://goo.gl/4odfQh
+
+* EndType(0): 0=OpenRound,1=ClosedPolygon,2=ClosedLine,3=OpenSquare,4=OpenButt. 
+ClipperOffset end type. See https://goo.gl/tj7gkX
+
+* MiterLimit(2.0): Miter limit for joint type Miter. See https://goo.gl/K8xX9h
+
+* RoundPreceision(0.0): Round joint precision. If =0, it defaults to Accuracy. 
+See https://goo.gl/4odfQh
+
+* PocketMode(0): 0=None,1=ZigZag,2=Offset,3=Spiral,4=ZigZagOffset. Selects the pocket toolpath pattern
+
+* ToolRadius(1.0): Tool radius for pocketing
+
+* PocketExtraOffset(0.0): Extra offset for pocketing
+
+* PocketStepover(0.0): Cutter diameter to step over on each pass. If =0, use ToolRadius.
+
+* FromCenter(true): Start pocketing from center
+
+* ZigAngle(45): Zig angle in degree
+
+* Thicken(false): Thicken the resulting wires with ToolRadius
+
+* SectionCount(0): Number of sections to generate. -1 means full sections.
+
+* Stepdown(1.0): Step down distance for each section
+
+* SectionOffset(0.0): Offset for the first section
+
+* SectionMode(2): 0=Absolute,1=BoundBox,2=Workplane. Section offset coordinate mode.
+'Absolute' means the absolute Z height to start section.
+'BoundBox' means relative Z height to the bounding box of all the children shape. Only
+positive value is allowed, which specifies the offset below the top Z of the bounding box.
+Note that OCC has trouble getting the minimumi bounding box of some solids, particularly
+those with non-planar surface.
+'Workplane' means relative to workplane.
 
 

@@ -360,4 +360,7 @@ move on to the next nearest plane.
 
 * min_dist(0.0): minimum distance for the generated new wires. Wires maybe broken if the
 algorithm see fits. Set to zero to disable wire breaking.
->>> 
+
+
+### 'Line' pocket mode. 
+ To get unidirectional line pattern, you need to pass sort_mode=0 to Path.fromShapes, and use 'direction' to control the line direction.

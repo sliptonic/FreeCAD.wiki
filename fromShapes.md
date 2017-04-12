@@ -1,6 +1,6 @@
-fromShapes(shapes, start=Vector(),  arc_plane=1, sort_mode=1, min_dist=0.0, abscissa=3.0, nearest_k=3, threshold=0.0, retraction=0.0, retract_axis=2, clearance=0.0, segmentation=0.0, deflection=0.01)
+# Returns a Path object from a list of shapes
 
-Returns a Path object from a list of shapes
+fromShapes(shapes, start=Vector(),  arc_plane=1, sort_mode=1, min_dist=0.0, abscissa=3.0, nearest_k=3, threshold=0.0, retraction=0.0, retract_axis=2, clearance=0.0, segmentation=0.0, deflection=0.01)
 
 * shapes: input list of shapes.
 

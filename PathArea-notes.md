@@ -1,6 +1,5 @@
 # Background
-PathArea is a wrapper for libarea.  libArea is an implementation of the clipper lib for polygon offsetting.
-PathArea was written by user Realthunder.
+PathArea is a wrapper for libarea written by user Realthunder.  LibArea is an implementation of the clipper lib for polygon offsetting.  ClipperLib was written by Angus Johnson.
 
 ## threads and links
 Most discussion about the use of PathArea occurs in the [new era thread](https://forum.freecadweb.org/viewtopic.php?f=15&t=20273&sid=272563b63b0325028a1fd36526dac8d7)
@@ -56,7 +55,10 @@ duplicate existing area object with params
 new_area = Path.Area(**area.getParams())
 ~~~
 
-# Logging
+set params to a dictionary
+~~~
+ setParams(**params)
+~~~
 
 # workplane
 workplane is optional.  If not set, Area will guess and use the top face parallel to XY plane.
@@ -65,12 +67,6 @@ Here's an easy way to set it to the XY plane itself.
 ~~~
 area.setPlane(Part.makeCircle(10))
 ~~~
-
-# Path Area
-
-## fill type.
-See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\
-
 
 # Docstring stuff:
 
@@ -180,7 +176,6 @@ will be created. A small offset is usually required to avoid the tagnetial cut.
 Note that OCC has trouble getting the minimum bounding box of some solids, particularly
 those with non-planar surface. It is recommended to use Workplane to specifiy the intended
 starting z height.
-
 
 * Project(false): The section is produced by normal pojecting the outline
 of all added shapes to the section plane, instead of slicing.

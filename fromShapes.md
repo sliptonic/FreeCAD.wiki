@@ -1,6 +1,8 @@
 # Returns a Path object from a list of shapes
 
-fromShapes(shapes, start=Vector(),  arc_plane=1, sort_mode=1, min_dist=0.0, abscissa=3.0, nearest_k=3, threshold=0.0, retraction=0.0, retract_axis=2, clearance=0.0, segmentation=0.0, deflection=0.01)
+fromShapes(shapes, start=Vector(),  arc_plane=1, sort_mode=1, min_dist=0.0, abscissa=3.0, nearest_k=3, orientation=0, direction=0, threshold=0.0, retraction=0.0, retract_axis=2, clearance=0.0, segmentation=0.0, feedrate=0.0, feedrate_v=0.0, verbose=true, abs_center=false, deflection=0.01)
+
+Returns a Path object from a list of shapes
 
 * shapes: input list of shapes.
 
@@ -29,6 +31,12 @@ The sampling is dong using OCC GCPnts_UniformAbscissa
 
 * nearest_k(3): Nearest k sampling vertices are considered during sorting
 
+* orientation(0): 0=None,1=CW,2=CCW. Enforce loop orientation
+Note the CW/CCW here specifies the outer wire orientation. For inner wires (holes), the
+enforced orientation is reversed
+
+* direction(0): 0=None,1=XPositive,2=XNegative,3=YPositive,4=YNegative,5=ZPositive,6=ZNegative. Enforce open path direction
+
 * threshold(0.0): If two wire's end points are separated within this threshold, they are consider
 as connected. You may want to set this to the tool diameter to keep the tool down.
 
@@ -41,6 +49,14 @@ value of the next move
 
 * segmentation(0.0): Break long curves into segments of this length. One use case is for PCB autolevel,
 so that more correction points can be inserted
+
+* feedrate(0.0): Normal move feed rate
+
+* feedrate_v(0.0): Vertical only (step down) move feed rate
+
+* verbose(true): If true, each motion GCode will contain full coordinate and feedrate
+
+* abs_center(false): Use absolute arc center mode (G90.1)
 
 * deflection(0.01): Deflection for non circular curve discretization. It also also used for
 discretizing circular wires when you 'Explode' the shape for wire operations

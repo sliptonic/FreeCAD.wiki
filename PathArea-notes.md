@@ -72,162 +72,8 @@ area.setPlane(Part.makeCircle(10))
 See https://goo.gl/5pYQQP",AREA_CLIPPER_FILL_TYPE))\
 
 
-##  Deflection parameter 
-#define AREA_PARAMS_DEFLECTION \
-        "Deflection for non circular curve discretization. It also also used for\n"\
-        "discretizing circular wires when you 'Explode' the shape for wire operations"))
-
-## Base parameters 
-    ((enum,fill,Fill,2,"Fill the output wires to make a face. \n"\
-        "Auto means make a face if any of the children has a face.",(None)(Face)(Auto)))\   
-
- ((enum,coplanar,Coplanar,2,\
-        "Specifies the way to check coplanar. 'Force' will discard non coplaner shapes,\n"\
-        "but 'Check' only gives warning.",(None)(Check)(Force)))\
-
-    ((bool,reorient,Reorient,true,\
-        "Re-orient closed wires in wire only shapes so that inner wires become holes."))\
-
-
-    ((bool,explode,Explode,false,\
-        "If true, Area will explode the first shape into disconnected open edges, \n"\
-        "with all curves discretized, so that later operations like 'Difference' \n"\
-        "behave like wire cutting. Without exploding, 'Difference' in ClipperLib\n"\
-        "behave like face cutting."))\
-
-
-    ((enum,open_mode,OpenMode,0,\
-        "Specify how to handle open wires. 'None' means combin without openeration.\n"\
-        "'Edges' means separate to edges before Union. ClipperLib seems to have an.\n"\
-        "urge to close open wires.",(None)(Union)(Edges)))\
-
-#define AREA_PARAMS_FIT_ARCS \
-    ((bool,fit_arcs,FitArcs,true,"Enable arc fitting"))
-
-
-## libarea algorithm option parameters 
-
-### tolerance
-(long)  Point coincidence tolerance
-
-### fit_arcs
-(boolean) 
-
-### Simplify
-(boolean)        Simplify polygons after operation.  [ref](https://goo.gl/Mh9XK1)
-
-### clean_distance
-(long)  Clean polygon smaller than this distance. [ref](https://goo.gl/jox3JY)
-
-### accuracy 
-(long)  Arc fitting accuracy
-
-### units
-(long)  Scaling factor for conversion to inch
-
-### min_arc_points
-(int) Minimum segments for arc discretization
-
-### max_arc_points
-(int) Maximum segments for arc discretization
-
-### clipper_scale
-(long) ClipperLib operates on integers. This is the scale factor to convert
-
-
-
-## Pocket parameters 
-
-#define AREA_PARAMS_POCKET \
-    ((enum,mode,PocketMode,0,"Selects the pocket toolpath pattern",(None)(ZigZag)(Offset)(Spiral)(ZigZagOffset)))\
-	((double,tool_radius,ToolRadius,1.0,"Tool radius for pocketing"))\
-	((double,extra_offset,PocketExtraOffset,0.0,"Extra offset for pocketing"))\
-	((double,stepover,PocketStepover,0.0,"Cutter diameter to step over on each pass. If =0, use ToolRadius."))\
-	((bool,from_center,FromCenter,true,"Start pocketing from center"))\
-	((double,zig_angle,ZigAngle,45,"Zig angle in degree"))
-
-#define AREA_PARAMS_POCKET_CONF \
-    ((bool,thicken,Thicken,false,"Thicken the resulting wires with ToolRadius"))
-
-/** Operation code */
-#define AREA_PARAMS_OPCODE \
-    ((enum,op,Operation,0,"Boolean operation.\n"\
-        "For the first four operations, see https://goo.gl/Gj8RUu.\n"\
-        "'Compound' means no operation, normally used to do Area.sortWires().",\
-        (Union)(Difference)(Intersection)(Xor)(Compound)))
-
-/** Offset parameters */
-#define AREA_PARAMS_OFFSET \
-    ((double,offset,Offset,0.0,"Offset value, positive for expansion, negative for shrinking"))\
-    ((long,extra_pass,ExtraPass,0,"Number of extra offset pass to generate."))\
-    ((double,stepover,Stepover,0.0,"Cutter diameter to step over on each pass. If =0, use Offset"))
-
-#define AREA_PARAMS_SECTION_EXTRA \
-    ((enum,mode,SectionMode,2,"Section offset coordinate mode.\n"\
-        "'Absolute' means the absolute Z height to start section.\n"\
-        "'BoundBox' means relative Z height to the bounding box of all the children shape. Only\n"\
-        "positive value is allowed, which specifies the offset below the top Z of the bounding box.\n"\
-        "Note that OCC has trouble getting the minimumi bounding box of some solids, particularly\n"\
-        "those with non-planar surface.\n"\
-        "'Workplane' means relative to workplane.",\
-        (Absolute)(BoundBox)(Workplane)))
-
-/** Section parameters */
-#define AREA_PARAMS_SECTION \
-    ((long,count,SectionCount,0,"Number of sections to generate. -1 means full sections."))\
-    ((double,stepdown,Stepdown,1.0,"Step down distance for each section"))\
-    ((double,offset,SectionOffset,0.0,"Offset for the first section"))\
-    AREA_PARAMS_SECTION_EXTRA
-
-#ifdef AREA_OFFSET_ALGO
-#   define AREA_PARAMS_OFFSET_ALGO \
-    ((enum,algo,Algo,0,"Offset algorithm type",(Clipper)(libarea)))
-#else
-#   define AREA_PARAMS_OFFSET_ALGO
-#endif
-
-/** Offset configuration parameters */
-#define AREA_PARAMS_OFFSET_CONF \
-    AREA_PARAMS_OFFSET_ALGO \
-    ((enum2,join_type,JoinType,0,"ClipperOffset join type. \nSee https://goo.gl/4odfQh",\
-        (Round)(Square)(Miter),(ClipperLib::JoinType,ClipperLib::jt)))\
-    ((enum2,end_type,EndType,0,"\nClipperOffset end type. See https://goo.gl/tj7gkX",\
-        (OpenRound)(ClosedPolygon)(ClosedLine)(OpenSquare)(OpenButt),(ClipperLib::EndType,ClipperLib::et)))\
-    ((double,miter_limit,MiterLimit,2.0,"Miter limit for joint type Miter. See https://goo.gl/K8xX9h"))\
-    ((double,round_precision,RoundPreceision,0.0,\
-        "Round joint precision. If =0, it defaults to Accuracy. \nSee https://goo.gl/4odfQh"))
-
-#define AREA_PARAMS_MIN_DIST \
-    ((double, min_dist, MinDistance, 0.0, \
-        "minimum distance for the generated new wires. Wires maybe broken if the\n"\
-        "algorithm see fits. Set to zero to disable wire breaking."))
-
-/** Area wire sorting parameters */
-#define AREA_PARAMS_SORT \
-    ((enum, sort_mode, SortMode, 1, "Wire sorting mode to optimize travel distance.\n"\
-        "'2D5' explode shapes into wires, and groups the shapes by its plane. The 'start' position\n"\
-        "chooses the first plane to start. The algorithm will then sort within the plane and then\n"\
-        "move on to the next nearest plane.\n"\
-        "'3D' makes no assumption of planarity. The sorting is done across 3D space\n",\
-        (None)(2D5)(3D)))\
-    AREA_PARAMS_MIN_DIST
-
-/** Area path generation parameters */
-#define AREA_PARAMS_PATH \
-    AREA_PARAMS_SORT \
-    ((double, threshold, RetractThreshold, 0.0,\
-        "If two wire's end points are separated within this threshold, they are consider\n"\
-        "as connected. You may want to set this to the tool diameter to keep the tool down."))\
-    ((double, height, RetractHeight, 0.0,"Tool retraction absolute height"))\
-    ((double, clearance, Clearance, 0.0,\
-        "When return from last retraction, this gives the pause height relative to the Z\n"\
-        "value of the next move"))\
-    ((double,segmentation,Segmentation,0.0,\
-        "Break long curves into segments of this length. One use case is for PCB autolevel,\n"\
-        "so that more correction points can be inserted"))
-
-
 # Docstring stuff:
+
 setParam(key=value...): Set algorithm parameters. You can call getParamsDesc() to 
 get a list of supported parameters and their descriptions.
 
@@ -293,7 +139,7 @@ ClipperOffset end type. See https://goo.gl/tj7gkX
 * RoundPreceision(0.0): Round joint precision. If =0, it defaults to Accuracy. 
 See https://goo.gl/4odfQh
 
-* PocketMode(0): 0=None,1=ZigZag,2=Offset,3=Spiral,4=ZigZagOffset. Selects the pocket toolpath pattern
+* PocketMode(0): 0=None,1=ZigZag,2=Offset,3=Spiral,4=ZigZagOffset,5=Line,6=Grid,7=Triangle. Selects the pocket toolpath pattern
 
 * ToolRadius(1.0): Tool radius for pocketing
 
@@ -303,64 +149,38 @@ See https://goo.gl/4odfQh
 
 * FromCenter(true): Start pocketing from center
 
-* ZigAngle(45): Zig angle in degree
+* Angle(45): Pattern angle in degree
+
+* AngleShift(0.0): Pattern angle shift for each section
+
+* Shift(0.0): Pattern shift distance for each section.
+The pocket patter will be shifted in othgnal direction by this amount for each section.
+This gives a 3D pattern mainly for 3D printing. The shift only applies to 'Offset', 'Grid'
+and 'Triangle'
 
 * Thicken(false): Thicken the resulting wires with ToolRadius
 
 * SectionCount(0): Number of sections to generate. -1 means full sections.
 
-* Stepdown(1.0): Step down distance for each section
+* Stepdown(1.0): Step down distance for each section.
+Positive value means going from top down, and negative the other way round
 
-* SectionOffset(0.0): Offset for the first section
+* SectionOffset(0.0): Offset for the first section. The direction of the offset is
+determined by the section direction (i.e. the signess of Stepdown). If going from top down,
+a positive value means offset downward, and if bottom up, it means upward
+
+* SectionTolerance(1e-5): Offset value added when hitting the boundary.
+When the section hits or over the shape boundary, a section with the height of that boundary
+will be created. A small offset is usually required to avoid the tagnetial cut.
 
 * SectionMode(2): 0=Absolute,1=BoundBox,2=Workplane. Section offset coordinate mode.
-'Absolute' means the absolute Z height to start section.
-'BoundBox' means relative Z height to the bounding box of all the children shape. Only
-positive value is allowed, which specifies the offset below the top Z of the bounding box.
-Note that OCC has trouble getting the minimumi bounding box of some solids, particularly
-those with non-planar surface.
-'Workplane' means relative to workplane.
-
-Section Heights
-
-makeSections( mode=2, heights=[], plane=None):
-Make a list of area holding the sectioned children shapes on given heights
-
-* mode(2): 0=Absolute,1=BoundBox,2=Workplane. Section offset coordinate mode.
-'Absolute' means the absolute Z height to start section.
-'BoundBox' means relative Z height to the bounding box of all the children shape. Only
-positive value is allowed, which specifies the offset below the top Z of the bounding box.
-Note that OCC has trouble getting the minimumi bounding box of some solids, particularly
-those with non-planar surface.
-'Workplane' means relative to workplane.
-
-* heights ([]): a list of section heights, the meaning of the value is determined by 'mode'.
-If not specified, the current SectionCount, and SectionOffset of this Area is used.
-
-* plane (None): optional shape to specify a section plane. If not give, the current workplane
-of this Area is used.
-
-# Sorting Wires
-sortWires(index=-1, count=0, start=Vector(), allow_break=False,  sort_mode=1, min_dist=0.0):
-Returns a tuple (wires,end): sorted wires with minimized travel distance, and the endpoint
-of the wires.
-
-* index (-1): the index of the section. -1 means all sections. No effect on planar shape.
-
-* count (0): the number of sections to return. <=0 means all sections starting from index.
-
-* start (Vector()): a vector specifies the start point.
-
-* sort_mode(1): 0=None,1=2D5,2=3D. Wire sorting mode to optimize travel distance.
-'2D5' explode shapes into wires, and groups the shapes by its plane. The 'start' position
-chooses the first plane to start. The algorithm will then sort within the plane and then
-move on to the next nearest plane.
-'3D' makes no assumption of planarity. The sorting is done across 3D space
+'Absolute' means the absolute Z height (given in SectionOffset) to start slicing.
+'BoundBox' means relative Z height to the bounding box of all the children shape.
+'Workplane' means relative to workplane, minus SectionOffset.
+Note that OCC has trouble getting the minimum bounding box of some solids, particularly
+those with non-planar surface. It is recommended to use Workplane to specifiy the intended
+starting z height.
 
 
-* min_dist(0.0): minimum distance for the generated new wires. Wires maybe broken if the
-algorithm see fits. Set to zero to disable wire breaking.
-
-
-### 'Line' pocket mode. 
- To get unidirectional line pattern, you need to pass sort_mode=0 to Path.fromShapes, and use 'direction' to control the line direction.
+* Project(false): The section is produced by normal pojecting the outline
+of all added shapes to the section plane, instead of slicing.

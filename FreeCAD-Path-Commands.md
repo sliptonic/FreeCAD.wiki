@@ -1,38 +1,38 @@
-[[Path_SelectLoop|Path_Selection]]
-PathDressup_RampEntry
-Path_Contour
-Path_Drilling',
-Path_Helix',
-Path_Pocket',
-Path_Profile_Edges',
-Path_MillFace',
-Path_Profile_Faces',
-Set_StartPoint
-Path_Job
-Path_ExportTemplate
-Path_Post
-Path_FaceProfile
-Path_ToolLenOffset
-PathDressup_Tag
-Path_ToolController
-Path_Sanity
-Path_Stop
-Path_FromShape
-Path_Hop
-Path_ToolLibraryEdit
-Path_FacePocket
-PathDressup_DragKnife
-Path_Plane
-Path_Dressup
-Path_Comment
-Path_Fixture
-Path_SimpleCopy
-Path_Engrave
-Path_Custom
-Path_Inspect
-Path_Copy
-Path_Stock
-Path_Surfacing
-PathDressup_Dogbone
-Path_Array
-Path_CompoundExtended
+- [[Path_SelectLoop|Path_SelectLoop]]
+- [[PathDressup_RampEntry|PathDressup_RampEntry]]
+- [[Path_Contour|Path_Contour]]
+- [[Path_Drilling|Path_Drilling]]
+- [[Path_Helix|Path_Helix]]
+- [[Path_Pocket|Path_Pocket]]
+- [[Path_Profile_Edges|Path_Profile_Edges]]
+- [[Path_MillFace|Path_MillFace]]
+- [[Path_Profile_Faces|Path_Profile_Faces]]
+- [[Set_StartPoint|Set_StartPoint]]
+- [[Path_Job|Path_Job]]
+- [[Path_ExportTemplate|Path_ExportTemplate]]
+- [[Path_Post|Path_Post]]
+- [[Path_FaceProfile|Path_FaceProfile]]
+- [[Path_ToolLenOffset|Path_ToolLenOffset]]
+- [[PathDressup_Tag|PathDressup_Tag]]
+- [[Path_ToolController|Path_ToolController]]
+- [[Path_Sanity|Path_Sanity]]
+- [[Path_Stop|Path_Stop]]
+- [[Path_FromShape|Path_FromShape]]
+- [[Path_Hop|Path_Hop]]
+- [[Path_ToolLibraryEdit|Path_ToolLibraryEdit]]
+- [[Path_FacePocket|Path_FacePocket]]
+- [[PathDressup_DragKnife|PathDressup_DragKnife]]
+- [[Path_Plane|Path_Plane]]
+- [[Path_Dressup|Path_Dressup]]
+- [[Path_Comment|Path_Comment]]
+- [[Path_Fixture|Path_Fixture]]
+- [[Path_SimpleCopy|Path_SimpleCopy]]
+- [[Path_Engrave|Path_Engrave]]
+- [[Path_Custom|Path_Custom]]
+- [[Path_Inspect|Path_Inspect]]
+- [[Path_Copy|Path_Copy]]
+- [[Path_Stock|Path_Stock]]
+- [[Path_Surfacing|Path_Surfacing]]
+- [[PathDressup_Dogbone|PathDressup_Dogbone]]
+- [[Path_Array|Path_Array]]
+- [[Path_CompoundExtended|Path_CompoundExtended]]

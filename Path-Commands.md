@@ -7,7 +7,7 @@
 - [[Path_Profile_Edges|Path_Profile_Edges]]
 - [[Path_MillFace|Path_MillFace]]
 - [[Path_Profile_Faces|Path_Profile_Faces]]
-- [[Set_StartPoint|Set_StartPoint]]
+- [[Path_Set_StartPoint|Set_StartPoint]]
 - [[Path_Job|Path_Job]]
 - [[Path_ExportTemplate|Path_ExportTemplate]]
 - [[Path_Post|Path_Post]]

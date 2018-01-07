@@ -17,13 +17,25 @@ Sets the Vertical Rapid Rate in new Tool Controllers to be used in post processo
 Sets the Vertical Rapid Rate in new Tool Controllers to be used in post processors that support customizable Rapid rates (ie Shopbot)
 
 ### SafeHeightOffset
+The usage of this field depends on SafeHeightExpression - by default, its value is added to StartDepth and used for SafeHeight of an operation.
+
 ### SafeHeightExpression
+Expression set for the SafeHeight of new operations
+
 ### ClearanceHeightOffset
+The usage of this field depends on ClearanceHeightExpression - by default, its value is added to StartDepth and used for ClearanceHeight of an operation.
+
 ### ClearanceHeightExpression
+Expression set for the ClearanceHeight of new operations.
 
 ### StartDepthExpression
+Expression used for StartDepth of new operations.
+
 ### FinalDepthExpression
+Expression used for FinalDepth of new operations.
+
 ### StepDownExpression
+Expression used for StepDown of new operations.
 
 ## Operation Parameters
 

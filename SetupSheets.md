@@ -46,17 +46,16 @@ _eg. If a 3/4 inch tool is used in a tool controller selected for an operation, 
 ## Operation Parameters
 
 The following are pulled from 
-OpFinalDepth
-OpStartDepth
-OpToolDiameter
+OpFinalDepth - The value of the FinalDepth property
+OpStartDepth - The value of the FinalDepth property
+OpToolDiameter - The value of the Tool Diameter property of the Tool Controller referenced by the operation.
 
 
-
-
-
-
+#SetupSheet Values
+Other values in the SetupSheet can be referenced directly:
 SetupSheet.ClearanceHeightOffset
 SetupSheet.SafeHeightOffset
+
 StartDepth
 SafeHeightOffset
 SafeHeightExpression

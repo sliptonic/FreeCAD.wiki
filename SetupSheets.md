@@ -6,12 +6,34 @@ Since SetupSheets are part of the Path Job, values do not changes the default be
 
 SetupSheets are particularly useful when saved with a   [[Job Template]].
 
+## SetupSheet Properties
 
-# Operation Parameters
+The following Properties can be customized in the SetupSheet
+
+### VertRapid
+Sets the Vertical Rapid Rate in new Tool Controllers to be used in post processors that support customizable Rapid rates (ie Shopbot)
+
+### HorizRapid
+Sets the Vertical Rapid Rate in new Tool Controllers to be used in post processors that support customizable Rapid rates (ie Shopbot)
+
+### SafeHeightOffset
+### SafeHeightExpression
+### ClearanceHeightOffset
+### ClearanceHeightExpression
+
+### StartDepthExpression
+### FinalDepthExpression
+### StepDownExpression
+
+## Operation Parameters
+
 The following are pulled from 
 OpFinalDepth
 OpStartDepth
 OpToolDiameter
+
+
+
 
 
 

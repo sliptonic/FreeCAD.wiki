@@ -51,7 +51,8 @@ OpStartDepth - The value of the FinalDepth property
 OpToolDiameter - The value of the Tool Diameter property of the Tool Controller referenced by the operation.
 
 
-#SetupSheet Values
+## SetupSheet Values
+
 Other values in the SetupSheet can be referenced directly:
 * SetupSheet.ClearanceHeightOffset
 * SetupSheet.SafeHeightOffset

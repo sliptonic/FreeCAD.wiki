@@ -53,14 +53,14 @@ OpToolDiameter - The value of the Tool Diameter property of the Tool Controller 
 
 #SetupSheet Values
 Other values in the SetupSheet can be referenced directly:
-SetupSheet.ClearanceHeightOffset
-SetupSheet.SafeHeightOffset
+* SetupSheet.ClearanceHeightOffset
+* SetupSheet.SafeHeightOffset
 
-StartDepth
-SafeHeightOffset
-SafeHeightExpression
-ClearanceHeightOffset
-ClearanceHeightExpression
-StartDepthExpression
-FinalDepthExpression
-StepDownExpression
+* StartDepth
+* SafeHeightOffset
+* SafeHeightExpression
+* ClearanceHeightOffset
+* ClearanceHeightExpression
+* StartDepthExpression
+* FinalDepthExpression
+* StepDownExpression

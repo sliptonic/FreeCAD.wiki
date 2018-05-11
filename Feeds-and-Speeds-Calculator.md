@@ -63,3 +63,6 @@ Next implement something in the UI.  Keep it simple.
 Extend tool definition to include missing data.
 Add a single info pane to the tool controller display to show everything that can be derived from what is already known.  
 
+# REFERENCE MATERIAL
+
+http://www.harveyperformance.com/in-the-loupe/speeds-and-feeds-101/

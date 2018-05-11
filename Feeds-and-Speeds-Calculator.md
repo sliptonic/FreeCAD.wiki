@@ -66,3 +66,5 @@ Add a single info pane to the tool controller display to show everything that ca
 # REFERENCE MATERIAL
 
 http://www.harveyperformance.com/in-the-loupe/speeds-and-feeds-101/
+
+http://brturn.github.io/feeds-and-speeds/beta.html

@@ -22,3 +22,9 @@ Special Purpose Operations/dressups
 4th axis wrap
 Engrave on surface.
 Inlay
+
+Broaching
+
+Thread Milling
+
+Openvoronoi

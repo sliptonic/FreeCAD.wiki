@@ -13,7 +13,7 @@ New operations are self-contained units of functionality.  Similar strategies ha
 New operations are self-contained units of functionality.  They are added to a limited (and controlled) set of categories that correspond to toolbars or sub-menus.  So we have a toolbar for 2D operations with icons for profile, engrave, etc.
 
 3) **The 'strategy'.**
-We have a limited and controlled set of meta-operations that come in flavors or 'strategies'  The 'operation' defines the user intent.  The 'strategy' defines the developers solution to achieve it.  There are only a handful of things a user can do on a model.  We could debate for a while what they are and never reach perfect consensus but basically:
+We have a limited and controlled set of meta-operations that come in flavors or 'strategies'  The 'operation' defines the user intent.  The 'strategy' defines the developers solution to achieve it.  When it comes to user intent, there are only a handful of things a user can do on a model.  We could debate for a while what they are and never reach perfect consensus but basically:
 1. clear an sub-area of the model (pocket)
 2. Cut around a shape (profile)
 3. Follow a line (engrave)

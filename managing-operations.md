@@ -23,5 +23,5 @@ We have a limited and controlled set of meta-operations that come in flavors or 
  
 For each of these, there's many MANY strategies possible. The adaptive clearing guy would never add a new operation.  Instead, he'd add a new strategy to the 'roughing' operation.  Maybe also the 'pocket' op.
 
-4) **The 'wizard'**
-One button on the toolbar to 'add new operations...'  which launches a wizard to help the user create and configure a new op.
+4) **The 'wonderful wizard of op'**
+One button on the toolbar to 'add new operations...'  which launches a wizard to help the user create and configure a new op.  Created ops might not even have a type.

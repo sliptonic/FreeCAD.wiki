@@ -9,7 +9,7 @@ Options:
 1) **The button explosion** (Basically what we have now)
 New operations are self-contained units of functionality.  Similar strategies have no connection to each other.  No method to convert one into another.  Icons propagate on the toolbar like horny rabbits.
 
-2) **The 'Hierarchy'. **
+2) **The 'Hierarchy'.**
 New operations are self-contained units of functionality.  They are added to a limited (and controlled) set of categories that correspond to toolbars or sub-menus.  So we have a toolbar for 2D operations with icons for profile, engrave, etc.
 
 3) **The 'strategy'.**

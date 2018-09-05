@@ -5,6 +5,7 @@
 
 * May have step-downs
 * uses stock boundaries
+* Start Depth = Stock Z-Max
 * Bottom = Model Z-max
 
 ## Plane the top of a feature
@@ -12,6 +13,7 @@
 
 * May have step-downs
 * Uses feature boundaries
+* Start Depth = ??
 * Bottom = Feature Z-max
 
 # Strategy

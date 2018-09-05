@@ -39,4 +39,26 @@ Modifications: Dogbones, Holding tags, Entry methods
 * Uses Model perimeter
 * Uses step-downs
 
+## Edge Feature Clearing
+![](https://i.imgur.com/JVy5Dpa.png)
+
+The user wants to remove material from an edge void by reducing it to chips. 
+
+Selection: Face(s), Edge(s)
+Modifications: Entry methods
+
+* Uses model and stock and selection to correctly identify the material to be removed
+* Uses step-downs
+
+## Edge Feature Profile
+![](https://i.imgur.com/hHq8RKv.png)
+
+The user wants to remove material from an edge void by cutting around the void shape. The main piece of material removed will come away intact rather than in chips. 
+
+Selection: Face(s), Edge(s)
+Modifications: Entry methods
+
+* Uses model and stock and selection to correctly identify the material to be removed
+* Uses step-downs
+
 # Strategy

@@ -25,7 +25,7 @@ Modifications: Entry methods
 * Bottom = Feature Z-max
 
 ## Cut Model from surrounding stock
-![](https://i.imgur.com/aCAYLq4.png)
+![](https://i.imgur.com/6DGXu3r.png)
 
 Selection: None
 Modifications: Dogbones, Holding tags, Entry methods

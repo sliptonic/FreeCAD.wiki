@@ -1,4 +1,33 @@
-# Intent
+# Intent & Strategies
+This page is an attempt to separate two ideas that are bound up in the 'operation' idea common in CAM systems. The operation usually implies both user intent as well as the strategy  employed to achieve that intent.  Here, we'll try to separate them.
+
+## Definitions (working)
+
+### Intent
+An intent encapsulates the machinists goal to use a specific tool to achieve a specific result
+
+Examples:
+* Use an endmill to clear a pocket area
+* Use an endmill to profile around a feature
+* Use an endmill to cut a shape from the surrounding stock
+* us an endmill to make a circular hole
+* Use a drill to make a circular hole
+
+### Strategy
+A strategy is a method employed to achieve an intent.  It takes as input:
+1. Intent
+   1.1 Tool
+2. Model
+3. Stock
+4. Selection
+
+### removalshape
+The removalshape is the representation of the material to be removed given a stock, model, and selection, and intent.  If the user selects a face from the model, the removalshape will be different for a pocketing intent vs a profiling intent.
+
+
+
+Changing strategy should produce a different(valid) toolpath but should not invalidate any of those four 
+
 This section describes user intent.  It says nothing about _how_ the tool moves only which material the user intends to remove or what outcome the user intends to achieve.
 
 

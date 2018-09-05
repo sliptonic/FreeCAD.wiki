@@ -5,7 +5,13 @@
 
 * May have step-downs
 * uses stock boundaries
-* Uses Model Z-max
+* Bottom = Model Z-max
 
+## Plane the top of a feature
+![](https://i.imgur.com/NC0LLbV.png)
+
+* May have step-downs
+* Uses feature boundaries
+* Bottom = Feature Z-max
 
 # Strategy

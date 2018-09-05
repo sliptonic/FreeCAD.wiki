@@ -3,9 +3,10 @@ This page is an attempt to separate two ideas that are bound up in the 'operatio
 
 ## Definitions (working)
 
+
 ### Intent
 An intent encapsulates the machinists goal to use a specific tool to achieve a specific result
-
+    
 Examples:
 * Use an endmill to clear a pocket area
 * Use an endmill to profile around a feature
@@ -29,6 +30,35 @@ The removalshape is the representation of the material to be removed given a sto
 Changing strategy should produce a different(valid) toolpath but should not invalidate any of those four 
 
 This section describes user intent.  It says nothing about _how_ the tool moves only which material the user intends to remove or what outcome the user intends to achieve.
+
+|intent | |
+| remove stock to model top |
+| plane the top of a feature |
+| cut around a feature |
+| cut model from surrounding stock |
+| clear material out of negative feature ("pocketing") |
+| debur a raw edge |
+| center-drill/spot-drill a hole |
+| drill a hole|
+| bore a hole |
+| ream a hole |
+| engrave a shape |
+| form a chamfer/fillet |
+| cut a slot |
+| broach a hole |
+| broach a corner |
+| mill a thread (internal) |
+| mill a thread (external) |
+| 3d roughing |
+| 3d surfacing |
+| v-carve / centerline engraving |
+
+
+
+
+
+
+
 
 
 ## Remove Stock to Model Top

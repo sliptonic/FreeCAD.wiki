@@ -3,10 +3,9 @@ This page is an attempt to separate two ideas that are bound up in the 'operatio
 
 ## Definitions (working)
 
-
 ### Intent
 An intent encapsulates the machinists goal to use a specific tool to achieve a specific result
-    
+
 Examples:
 * Use an endmill to clear a pocket area
 * Use an endmill to profile around a feature
@@ -31,9 +30,12 @@ Changing strategy should produce a different(valid) toolpath but should not inva
 
 This section describes user intent.  It says nothing about _how_ the tool moves only which material the user intends to remove or what outcome the user intends to achieve.
 
-|intent | |
-| remove stock to model top |
-| plane the top of a feature |
+
+# milling
+|intent | Strategies |
+| -- | -- |
+| remove stock to model top | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |
+| plane the top of a feature | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |
 | cut around a feature |
 | cut model from surrounding stock |
 | clear material out of negative feature ("pocketing") |
@@ -54,10 +56,33 @@ This section describes user intent.  It says nothing about _how_ the tool moves 
 | v-carve / centerline engraving |
 
 
+# Lathe
+|intent | Strategies |
+| -- | -- |
+|Reduce stock to model diameter|
+|Face the stock end to make it square|
+|Center/Spot drill the end of the stock|
+|Drill the center of the stock|
+|Turn the profile of the model|
+|Part the model from the stock|
+|Turn an outside thread|
+|Turn an inside thread|
+|Knurl the surface|
+|Apply a shape-forming tool|
 
+# 4th Axis
+|intent | Strategies |
+| -- | -- |
+|Mill a profile|
+|Engrave a shape|
 
-
-
+# 2D Machine (laser, plasma, waterjet)
+|intent | Strategies |
+| -- | -- |
+|Cut around a feature |
+|Cut Model from surrounding stock|
+|Engrave a shape|
+|Raster a shape|
 
 
 

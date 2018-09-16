@@ -1,6 +1,8 @@
 # Developing Operations
 Think twice before creating a new operation.  More often than not, it's preferable to add functionality to existing operations rather than build a new one.  
 
+All operations should have a task panel
+
 ## Files
 The following files must be (c)reated or (m)odified
 
@@ -29,10 +31,20 @@ This file is modified to register the gui commands in the toolbars and menus.
 This file directs the creation of the resource file which contains all the gui elements to be loaded dynamically at run time.  Your .ui file and icons need to be added here to be available at run.
 
 
-
 # Developing Dressups
-FreeCAD/src/Mod/Path/PathScripts/PathDressupABC.py
+Dressups are easier to develop than operations. The guidelines for whether a dressup is appropriate:
+1. Does the proposed logic modify an existing path?
+2. Does the proposed logic compensate for some real-world limitation of the material, machine, or tool?
+3. Is it conceivable that the same modification could be applied to more than one operation type?
 
+## Files
+### (c) FreeCAD/src/Mod/Path/PathScripts/PathDressupABC.py
+This is the main dressup file.  It contains the logic for modifying the base path.
+### (m) FreeCAD/src/Mod/Path/CMakeLists.txt
+Modify this file to include the various files that need to be installed on the client machine.  Just follow the standard.  New entries should be in alphabetical order.
+
+### (m) FreeCAD/src/Mod/Path/InitGui.py
+This file is modified to register the gui commands in the toolbars and menus.  
 
 # Developing Post Processors
 FreeCAD/src/Mod/Path/PathScripts/post/foo_post.py

@@ -1,7 +1,14 @@
 # Developing Operations
 Think twice before creating a new operation.  More often than not, it's preferable to add functionality to existing operations rather than build a new one.  
 
-All operations should have a task panel
+## Guidelines for creating new operations:
+1) The new operation meets a different kind of user intent. New tool paths for meeting the same intent should probably be implemented as improvements to existing operations.  eg.  We have operations for clearing a pocket.  A new way of clearing a pocket should be an improvement to pocket rather than a new operation.
+
+2) [[I want to say something here about machine types but don't know what]]  
+
+3) All operations should have a task panel
+4) All operations should have a unique icon
+
 
 ## Files
 The following files must be (c)reated or (m)odified

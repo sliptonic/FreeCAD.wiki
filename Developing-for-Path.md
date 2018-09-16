@@ -1,0 +1,38 @@
+# Developing Operations
+Think twice before creating a new operation.  More often than not, it's preferable to add functionality to existing operations rather than build a new one.  
+
+## Files
+The following files must be (c)reated or (m)odified
+
+### (c) FreeCAD/src/Mod/Path/Gui/Resources/panels/PageOpXYZEdit.ui 
+This is the task panel edit page for the operation.  New ops will have one or more of these.
+
+### (c) FreeCAD/src/Mod/Path/Gui/Resources/icons/Path-XYZ.svg
+This is the icon that will display in the menu or on the toolbar. 
+
+### (c) FreeCAD/src/Mod/Path/PathScripts/PathXYZGui.py
+This is the GUI for the operation. GUI handling is built on a set of subclasses.  Investigate the existing operations thoroughly or ask for help.
+
+### (c) FreeCAD/src/Mod/Path/PathScripts/PathXYZ.py
+This is the main file for the operation.  It defines the logic for generating the actual tool path.
+
+### (m) FreeCAD/src/Mod/Path/PathScripts/PathSelection.py
+This controls how selection is handled.  New operations will require a selection gate.  Follow the standard
+
+### (m) FreeCAD/src/Mod/Path/CMakeLists.txt
+Modify this file to include the various files that need to be installed on the client machine.  Just follow the standard.  New entries should be in alphabetical order.
+
+### (m) FreeCAD/src/Mod/Path/InitGui.py
+This file is modified to register the gui commands in the toolbars and menus.  
+
+### (m) FreeCAD/src/Mod/Path/Gui/Path.qrc
+This file directs the creation of the resource file which contains all the gui elements to be loaded dynamically at run time.  Your .ui file and icons need to be added here to be available at run.
+
+
+
+# Developing Dressups
+FreeCAD/src/Mod/Path/PathScripts/PathDressupABC.py
+
+
+# Developing Post Processors
+FreeCAD/src/Mod/Path/PathScripts/post/foo_post.py

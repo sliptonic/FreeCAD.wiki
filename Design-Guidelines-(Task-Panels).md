@@ -1,6 +1,11 @@
-
 # Task Panels
+Task panels are the UI concept uses throughout FreeCAD for modal actions requiring user input. Task Panels appear on the 'Tasks' tab of the comboview.
+
+## General Guidelines
+* Tasks should always correspond to a transaction.  Thus pressing the 'undo' button immediately after closing a task, should revert everthing done in that task. 
+
 ## Primary Buttons
+
 Primary Task Panel buttons should appear at the top of the panel
 Task Panels should always provide at least two primary buttons to control the overall transaction:
 'ok' button commits the current task configuration and dismisses the panel.

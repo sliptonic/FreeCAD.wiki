@@ -10,7 +10,8 @@ G54 is the default WCS in most controllers.  We currently post-process jobs for 
 * Do all operations possible in first WCS with the current tool, repeat in second WCS, Call for tool change, return to first, etc.
 * Do one operation in first WCS, switch to second WCS, second op in first WCS, second op in second WCS, etc.
 
-## Multi-spindle programming.  More and more commercial systems have multiple independent spindles.  The spindles can be performing different work in different parts of the stock or can be doing identical work.  Need to investigate the options here.
+## Multi-spindle programming.  
+More and more commercial systems have multiple independent spindles.  The spindles can be performing different work in different parts of the stock or can be doing identical work.  Need to investigate the options here.
 
 # Tool Definition.
 

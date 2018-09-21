@@ -2,16 +2,19 @@
 
 ## Job Types
 User selects when creating job.  Equivalent to selecting a machine type.  (Lathe, mill, 4th axis)  
-The type of job drives which operations & dressups are allowed or appropriate.  
+The type of job drives which operations & dressups are allowed or appropriate.
 
 ## Work Coordinate Systems
 G54 is the default WCS in most controllers.  We currently post-process jobs for the G54 system only.  However, it is possible to set up multiple WCS in a job and make more than one part at at time.  Postprocessing would copy the gcode for each WCS in optional ways
 * Do all operations in one WCS, then switch and repeat in the other
 * Do all operations possible in first WCS with the current tool, repeat in second WCS, Call for tool change, return to first, etc.
 * Do one operation in first WCS, switch to second WCS, second op in first WCS, second op in second WCS, etc.
+https://www.youtube.com/watch?v=-Qtvj5iM_VI
+
 
 ## Multi-spindle programming.  
-More and more commercial systems have multiple independent spindles.  The spindles can be performing different work in different parts of the stock or can be doing identical work.  Need to investigate the options here.
+More and more commercial systems have multiple independent spindles.  The spindles can simultaneously execute different work in different parts of the stock or can be execute identical work.  
+(RESEARCHING)
 
 # Tool Definition.
 
@@ -63,6 +66,10 @@ OpenCamlib Drop cutter uses the tool shape.  So a 4th axis carve should be possi
 Make it easier to write new posts.
 
 # Miscellaneous Tools and UI improvements
+
+## Partial Loop Selection
+Allow user to select two non-connected edges in a loop.  The tool will complete the chain-select going clockwise. This is an feature improvement to the the existing loop select tool
+
 ## Feed/speed calculator?
 Suggest Feed / Speed given IPT/chipload 
 

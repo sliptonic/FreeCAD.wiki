@@ -31,6 +31,8 @@ A better GUI for creating TCs, importing and exporting,  Sorting tools. etc
 
 # Operations
 
+## Better selection tools.  We should find a way to show the removal shape like a 'ghost' and show it while the user is building the base geometry.
+
 ## Milling
 ### slotting operation
 This is partly addressed now with toroidal and extension.  What's left?

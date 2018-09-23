@@ -71,13 +71,13 @@ http://brturn.github.io/feeds-and-speeds/beta.html
 
 
 Cutting speed  (SFM)
-SFM - Also called surface speed or simply speed is the speed difference (relative velocity) between the cutting tool and the surface of the workpiece it is operating on.  It is expressed in units of distance along the workpiece surface per unit of time, typically surface feet per minute (sfm) or meters per minute(m/min).
+SFM - Also called surface speed or simply speed is the speed difference (relative velocity) between the cutting tool and the surface of the workpiece it is operating on.  It is expressed in units of distance along the workpiece surface per unit of time, typically surface feet per minute (sfm) or meters per minute(m/min).  Materials have an ideal working surface speed but most materials can be successfully worked at a range of surface speeds.
 
 Feed rate (IPR)
 IPR - Also called, feedrate, or called simply feed) is the relative velocity at which the cutter is advanced along the workpiece. The units are almost always distance per spindle revolution (inches per revolution [in/rev or ipr] or millimeters per revolution [mm/rev]).
 
 "Chip Load" (IPT)
-IPT - Also called Inch Per Tooth, chip load per tooth (CLPT), or simply chip load is the amount of material being removed by each flute of the cutting tool per revolution. for more information SEE "Chip Formation"
+IPT - Also called Inch Per Tooth, chip load per tooth (CLPT), or simply chip load is the amount of material being removed by each flute of the cutting tool per revolution.  Chip-load is critical.  If the flute is overloaded, the cutter cannot evacuate the material and the cutter can break.  If the load isn't high enough, the cutter will rub creating heat and dulling faster.  Accurate chipload data comes from the tool manufacturer.
 
 Revolutions per minute (RPM)
-RPM (abbreviated: rev/min, r/min, or r·min−1) is a measure of the frequency of a rotation. It annotates the number of turns completed in one minute around a fixed axis. It is used as a measure of rotational speed of a mechanical component.
+RPM (abbreviated: rev/min, r/min, or r·min−1) is a measure of the frequency of a rotation. It annotates the number of turns completed in one minute around a fixed axis. It is used as a measure of rotational speed of a mechanical component. RPM and tool diameter relate to the surface speed.  However, many machines are limited on what RPM they can achieve.

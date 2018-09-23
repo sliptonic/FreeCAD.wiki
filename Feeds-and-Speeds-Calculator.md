@@ -68,3 +68,16 @@ Add a single info pane to the tool controller display to show everything that ca
 http://www.harveyperformance.com/in-the-loupe/speeds-and-feeds-101/
 
 http://brturn.github.io/feeds-and-speeds/beta.html
+
+
+Cutting speed  (SFM)
+SFM - Also called surface speed or simply speed is the speed difference (relative velocity) between the cutting tool and the surface of the workpiece it is operating on.  It is expressed in units of distance along the workpiece surface per unit of time, typically surface feet per minute (sfm) or meters per minute(m/min).
+
+Feed rate (IPR)
+IPR - Also called, feedrate, or called simply feed) is the relative velocity at which the cutter is advanced along the workpiece. The units are almost always distance per spindle revolution (inches per revolution [in/rev or ipr] or millimeters per revolution [mm/rev]).
+
+"Chip Load" (IPT)
+IPT - Also called Inch Per Tooth, chip load per tooth (CLPT), or simply chip load is the amount of material being removed by each flute of the cutting tool per revolution. for more information SEE "Chip Formation"
+
+Revolutions per minute (RPM)
+RPM (abbreviated: rev/min, r/min, or r·min−1) is a measure of the frequency of a rotation. It annotates the number of turns completed in one minute around a fixed axis. It is used as a measure of rotational speed of a mechanical component.

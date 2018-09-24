@@ -22,7 +22,9 @@ More and more commercial systems have multiple independent spindles.  The spindl
 As of Sept 2018 we only use Diameter (D) in any calculation.
 We could use cutting edge height (H) to compare against step-down.  
 
-At a minimum, we should add a shape selector that has options for Ball, Cylinder, and Bull/Toroidal cutters. These are the cutter shapes that OCL uses and it DOES take them into account when doing the waterline and dropcutter calculations.
+~~At a minimum, we should add a shape selector that has options for Ball, Cylinder, and Bull/Toroidal cutters. These are the cutter shapes that OCL uses and it DOES take them into account when doing the waterline and dropcutter calculations.~~
+
+Need to add flute count and chipload properties
 
 At the other extreme, is attempting to achieve some kind of ISO compliance.  The standards for this are huge and not easily available.  It's one of those 'standards' you have to pay $$ for.
 

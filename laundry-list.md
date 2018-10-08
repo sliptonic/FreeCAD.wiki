@@ -5,10 +5,12 @@ User selects when creating job.  Equivalent to selecting a machine type.  (Lathe
 The type of job drives which operations & dressups are allowed or appropriate.
 
 ## Work Coordinate Systems
-G54 is the default WCS in most controllers.  We currently post-process jobs for the G54 system only.  However, it is possible to set up multiple WCS in a job and make more than one part at at time.  Postprocessing would copy the gcode for each WCS in optional ways
-* Do all operations in one WCS, then switch and repeat in the other
-* Do all operations possible in first WCS with the current tool, repeat in second WCS, Call for tool change, return to first, etc.
-* Do one operation in first WCS, switch to second WCS, second op in first WCS, second op in second WCS, etc.
+G54 is the default WCS in most controllers.  We currently post-process jobs for the G54 system only.  However, it is possible to set up multiple WCS in a job and make more than one part at at time.  Postprocessing would copy the gcode for each WCS in optional ways:
+
+* (Order by WCS) Do all operations and tool changes in one WCS, then switch WCS and repeat
+* (Order by tool) Do all operations possible in first WCS with the current tool. Switch WCS and repeat. After last WCS, change tool, return to first WCS and do all ops with that tool.  Etc. 
+* (order by op) Do first operation in first WCS, first op in second WCS, second op in first WCS, second op in second WCS, etc.
+
 https://www.youtube.com/watch?v=-Qtvj5iM_VI
 
 

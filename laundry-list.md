@@ -87,3 +87,8 @@ User should be able to specify areas to avoid where clamps and other obstruction
 
 ## automatic helper objects for edge features
 User should be able to select an arbitrary set of faces and edges to identify void 'features' for clearing and profiling 
+
+## Disabled Operations should have an icon overlay - big red X
+
+## a command and keyboard equivalent should exist to toggle operation active
+

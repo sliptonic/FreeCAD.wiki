@@ -37,6 +37,7 @@ This section describes user intent.  It says nothing about _how_ the tool moves 
 | remove stock to model top | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |
 | plane the top of a feature | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |
 | cut around a feature |
+| cut around a negative feature |
 | cut model from surrounding stock |
 | clear material out of negative feature ("pocketing") |
 | debur a raw edge |

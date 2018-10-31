@@ -37,6 +37,9 @@ This file is modified to register the gui commands in the toolbars and menus.
 ### (m) FreeCAD/src/Mod/Path/Gui/Resources/Path.qrc
 This file directs the creation of the resource file which contains all the gui elements to be loaded dynamically at run time.  Your .ui file and icons need to be added here to be available at run.
 
+### (m) FreeCAD/src/Mod/Path/PathScripts/PathGUIINit.py
+add your GUI file here to the import list
+
 
 # Developing Dressups
 Dressups are easier to develop than operations. The guidelines for whether a dressup is appropriate:

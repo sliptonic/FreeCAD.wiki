@@ -34,7 +34,7 @@ Modify this file to include the various files that need to be installed on the c
 ### (m) FreeCAD/src/Mod/Path/InitGui.py
 This file is modified to register the gui commands in the toolbars and menus.  
 
-### (m) FreeCAD/src/Mod/Path/Gui/Path.qrc
+### (m) FreeCAD/src/Mod/Path/Gui/Resources/Path.qrc
 This file directs the creation of the resource file which contains all the gui elements to be loaded dynamically at run time.  Your .ui file and icons need to be added here to be available at run.
 
 

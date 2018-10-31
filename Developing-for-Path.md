@@ -14,10 +14,10 @@ Think twice before creating a new operation.  More often than not, it's preferab
 The following files must be (c)reated or (m)odified
 
 ### (c) FreeCAD/src/Mod/Path/Gui/Resources/panels/PageOpXYZEdit.ui 
-This is the task panel edit page for the operation.  New ops will have one or more of these.
+This is the task panel edit page for the operation.  New ops will have one or more of these.  Edit with QT Designer
 
 ### (c) FreeCAD/src/Mod/Path/Gui/Resources/icons/Path-XYZ.svg
-This is the icon that will display in the menu or on the toolbar. 
+This is the icon that will display in the menu or on the toolbar. Edit with inkscape.  FreeCAD has some standards for icon design.  Search the forum or ask.
 
 ### (c) FreeCAD/src/Mod/Path/PathScripts/PathXYZGui.py
 This is the GUI for the operation. GUI handling is built on a set of subclasses.  Investigate the existing operations thoroughly or ask for help.

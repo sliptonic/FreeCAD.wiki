@@ -1,3 +1,6 @@
+# Better unit testing
+Need to be able to test all common use-cases for operations
+
 
 # Multi-spindle programming.  
 More and more commercial systems have multiple independent spindles.  The spindles can simultaneously execute different work in different parts of the stock or can be execute identical work.  

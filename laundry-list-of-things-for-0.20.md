@@ -36,3 +36,8 @@ User should be able to specify areas to avoid where clamps and other obstruction
 ## heights/depths
 
 # Improve scriptability
+
+# Feed & Speed Calculator or interface to external
+
+# CAMSIM/CAMotics integration
+

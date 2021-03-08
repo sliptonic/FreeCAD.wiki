@@ -24,7 +24,10 @@ A strategy is a method employed to achieve an intent.  It takes as input:
 A user should be free to change strategy to produce a different(valid) toolpath but the change should not invalidate any of those four inputs.
 
 This section describes user intent as commonly described by 'operations'  It's broken into machining types for clarity.
-
+Lampert Types:
+ VC -- Volume Clearing
+ LF -- Line Following
+ S -- Spot
 
 # milling
 |intent | Strategies | Lampert Type|
@@ -53,32 +56,33 @@ This section describes user intent as commonly described by 'operations'  It's b
 
 
 # Lathe
-|intent | Strategies |
-| -- | -- |
-|Reduce stock to model diameter|
-|Face the stock end to make it square|
-|Center/Spot drill the end of the stock|
-|Drill the center of the stock|
-|Turn the profile of the model|
-|Part the model from the stock|
-|Turn an outside thread|
-|Turn an inside thread|
-|Knurl the surface|
-|Apply a shape-forming tool|
+|intent | Strategies | Lampert Type|
+| -- | -- | -- |
+|Reduce stock to model diameter| | VC |
+|Face the stock end to make it square| | VC |
+|Center/Spot drill the end of the stock| | S |
+|Drill the center of the stock| | S |
+|Turn the profile of the model| | LF |
+|Part the model from the stock| | LF |
+|Turn an outside thread| | LF |
+|Turn an inside thread| | LF |
+|Knurl the surface| | LF |
+|Apply a shape-forming tool| | LF |
 
 # 4th Axis
-|intent | Strategies |
-| -- | -- |
-|Mill a profile|
-|Engrave a shape|
+|intent | Strategies | Lampert Type|
+| -- | -- | -- |
+|Mill a profile| | LF |
+|Engrave a shape| | LF |
 
 # 2D Machine (laser, plasma, waterjet)
-|intent | Strategies |
-| -- | -- |
-|Cut around a feature |
-|Cut Model from surrounding stock|
-|Engrave a shape|
-|Raster a shape|
+|intent | Strategies | Lampert Type|
+| -- | -- | -- |
+|Cut around a feature | | LF |
+|Cut Model from surrounding stock| | LF |
+|Engrave a shape| | LF |
+|Raster a shape| | ? |
+|Pattern Fill| | VC |
 
 
 

@@ -37,7 +37,7 @@ This section describes user intent as commonly described by 'operations'  It's b
 | clear material out of negative feature ("pocketing") | | VC |
 | debur a raw edge | | LF |
 | center-drill/spot-drill a hole | | S |
-| drill a hole | S |
+| drill a hole |  | S |
 | bore a hole | | S |
 | ream a hole | | S |
 | engrave a shape | | LF |
@@ -47,8 +47,8 @@ This section describes user intent as commonly described by 'operations'  It's b
 | broach a corner | | LF |
 | mill a thread (internal) | | LF |
 | mill a thread (external) | | LF |
-| 3d roughing |<ul><li>adaptive</li><li>dropcutter</li><li>waterline</li></ul> | VC |
-| 3d surfacing |<ul><li>adaptive</li><li>dropcutter</li><li>waterline</li></ul> | VC |
+| 3d roughing |<ul><li>dropcutter</li><li>waterline</li></ul> | VC |
+| 3d surfacing |<ul><li>dropcutter</li><li>waterline</li></ul> | VC |
 | v-carve / centerline engraving | | VC |
 
 

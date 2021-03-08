@@ -31,25 +31,25 @@ This section describes user intent as commonly described by 'operations'  It's b
 | -- | -- | -- |
 | remove stock to model top | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> | VC |
 | plane the top of a feature | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |VC |
-| cut around a feature |
-| cut around a negative feature |
-| cut model from surrounding stock |
-| clear material out of negative feature ("pocketing") |
-| debur a raw edge |
-| center-drill/spot-drill a hole |
-| drill a hole|
-| bore a hole |
-| ream a hole |
-| engrave a shape |
-| form a chamfer/fillet |
-| cut a slot |
+| cut around a feature | LF |
+| cut around a negative feature | LF |
+| cut model from surrounding stock | LF |
+| clear material out of negative feature ("pocketing") | VC |
+| debur a raw edge | LF |
+| center-drill/spot-drill a hole | S |
+| drill a hole| S |
+| bore a hole | S |
+| ream a hole | S |
+| engrave a shape | LF |
+| form a chamfer/fillet | LF |
+| cut a slot | LF |
 | broach a hole |
-| broach a corner |
-| mill a thread (internal) |
-| mill a thread (external) |
-| 3d roughing |
-| 3d surfacing |
-| v-carve / centerline engraving |
+| broach a corner | LF |
+| mill a thread (internal) | LF |
+| mill a thread (external) | LF |
+| 3d roughing | VC |
+| 3d surfacing | VC |
+| v-carve / centerline engraving | VC |
 
 
 # Lathe

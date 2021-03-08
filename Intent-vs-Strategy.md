@@ -27,10 +27,10 @@ This section describes user intent as commonly described by 'operations'  It's b
 
 
 # milling
-|intent | Strategies |
-| -- | -- |
-| remove stock to model top | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |
-| plane the top of a feature | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |
+|intent | Strategies | Lampert Type|
+| -- | -- | -- |
+| remove stock to model top | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> | VC |
+| plane the top of a feature | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |VC |
 | cut around a feature |
 | cut around a negative feature |
 | cut model from surrounding stock |

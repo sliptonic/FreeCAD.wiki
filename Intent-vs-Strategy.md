@@ -16,10 +16,10 @@ Examples:
 ### Strategy
 A strategy is a method employed to achieve an intent.  It takes as input:
 1. Intent
-   1.1 Tool
-2. Model
-3. Stock
-4. Selection
+2. Tool
+3. Model
+4. Stock
+5. Selection
 
 ### removalshape
 The removalshape is the representation of the material to be removed given a stock, model, and selection, and intent.  If the user selects a face from the model, the removalshape will be different for a pocketing intent vs a profiling intent.

@@ -21,14 +21,9 @@ A strategy is a method employed to achieve an intent.  It takes as input:
 4. Stock
 5. Selection
 
-### removalshape
-The removalshape is the representation of the material to be removed given a stock, model, and selection, and intent.  If the user selects a face from the model, the removalshape will be different for a pocketing intent vs a profiling intent.
+A user should be free to change strategy to produce a different(valid) toolpath but the change should not invalidate any of those four inputs.
 
-
-
-Changing strategy should produce a different(valid) toolpath but should not invalidate any of those four 
-
-This section describes user intent.  It says nothing about _how_ the tool moves only which material the user intends to remove or what outcome the user intends to achieve.
+This section describes user intent as commonly described by 'operations'  It's broken into machining types for clarity.
 
 
 # milling

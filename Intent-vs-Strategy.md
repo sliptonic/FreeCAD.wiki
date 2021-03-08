@@ -29,7 +29,7 @@ Lampert Types:
  LF -- Line Following
  S -- Spot
 
-# milling
+# milling (2D, 2.5D, 3D, 4th axis)
 |intent | Strategies | Lampert Type|
 | -- | -- | -- |
 | remove stock to model top | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> | VC |
@@ -38,22 +38,27 @@ Lampert Types:
 | cut around a negative feature | | LF |
 | cut model from surrounding stock | | LF |
 | clear material out of negative feature ("pocketing") | | VC |
-| debur a raw edge | | LF |
+| deburr a raw edge | | LF |
 | center-drill/spot-drill a hole | | S |
 | drill a hole |  | S |
 | bore a hole | | S |
 | ream a hole | | S |
 | engrave a shape | | LF |
 | form a chamfer/fillet | | LF |
-| cut a slot | | LF |
+| cut a slot | <ul><li>adaptive</li><li>straightline</li></ul> | LF, VC |
 | broach a hole | | S |
 | broach a corner | | LF |
-| mill a thread (internal) | | LF |
+| mill a thread (internal) |<ul><li>tapping</li><li>threadmilling</li></ul>  | LF, S |
 | mill a thread (external) | | LF |
 | 3d roughing |<ul><li>dropcutter</li><li>waterline</li></ul> | VC |
 | 3d surfacing |<ul><li>dropcutter</li><li>waterline</li></ul> | VC |
 | v-carve / centerline engraving | | VC |
-
+| Plunge Milling | | VC |
+| Jeweling | | VC |
+| Surface Probing | | VC |
+| Corner clearing| <ul><li>pencil</li><li>profile</li><li>broaching</li></ul> | LF, ? |
+|Raster a shape| | ? |
+|Pattern Fill| | VC |
 
 # Lathe
 |intent | Strategies | Lampert Type|
@@ -67,22 +72,8 @@ Lampert Types:
 |Turn an outside thread| | LF |
 |Turn an inside thread| | LF |
 |Knurl the surface| | LF |
-|Apply a shape-forming tool| | LF |
+|Apply a with a shape-forming tool| | LF |
 
-# 4th Axis
-|intent | Strategies | Lampert Type|
-| -- | -- | -- |
-|Mill a profile| | LF |
-|Engrave a shape| | LF |
-
-# 2D Machine (laser, plasma, waterjet)
-|intent | Strategies | Lampert Type|
-| -- | -- | -- |
-|Cut around a feature | | LF |
-|Cut Model from surrounding stock| | LF |
-|Engrave a shape| | LF |
-|Raster a shape| | ? |
-|Pattern Fill| | VC |
 
 
 

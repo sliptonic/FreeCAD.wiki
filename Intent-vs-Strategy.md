@@ -65,7 +65,7 @@ Lampert Types:
 |Face the stock end to make it square| | VC |
 | Create a drilling 'dimple' |<ul><li>spot-drill</li><li>center-drill</li></ul>  | S |
 |Drill the center of the stock| | S |
-|Turn the profile of the model| | LF |
+|Turn the profile of the model| | VC, LF |
 |Part the model from the stock| | LF |
 |Turn an outside thread| | LF |
 |Turn an inside thread| | LF |

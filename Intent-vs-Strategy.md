@@ -24,6 +24,7 @@ A strategy is a method employing a specific tool to achieve an intent.  It takes
 A user should be free to change strategy to produce a different(valid) toolpath but the change should not invalidate any of those four inputs.
 
 This section describes user intent as commonly described by 'operations'  It's broken into machining types for clarity.
+
 Lampert Types:
 <ul>
 <li>VC -- Volume Clearing</li>

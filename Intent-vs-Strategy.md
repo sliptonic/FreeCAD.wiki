@@ -34,38 +34,36 @@ Lampert Types:
 | -- | -- | -- |
 | remove stock to model top | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> | VC |
 | plane the top of a feature | <ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul> |VC |
-| cut around a feature | | LF |
-| cut around a negative feature | | LF |
-| cut model from surrounding stock | | LF |
-| clear material out of negative feature ("pocketing") | | VC |
+| cut around a feature |<ul><li>profile</li><li>aligned knife cutting</li></ul> | LF |
+| cut around a negative feature |<ul><li>profile</li><li>aligned knife cutting</li></ul> | LF |
+| cut model from surrounding stock |<ul><li>profile</li><li>aligned knife cutting</li></ul> | LF |
+| clear material out of negative feature ("pocketing") |<ul><li>adaptive</li><li>zigzag</li><li>offset</li></ul>  | VC |
 | deburr a raw edge | | LF |
-| center-drill/spot-drill a hole | | S |
-| drill a hole |  | S |
-| bore a hole | | S |
-| ream a hole | | S |
-| engrave a shape | | LF |
-| form a chamfer/fillet | | LF |
+| Create a drilling 'dimple' |<ul><li>spot-drill</li></ul>  | S |
+| create a circular hole |<ul><li>drill</li><li>helical milling</li><li>annular cutting</li></ul>  | S |
+| enlarge/refine a circular hole |<ul><li>bore</li><li>ream</li></ul>  | S |
+| create a recess for a bolt head |<ul><li>countersink</li><li>counterbore</li></ul>  | S |
+| engrave text or pattern |<ul><li>engraving</li><li>v-carving (centerline)</li></ul> | LF |
+| Shape an edge |<ul><li>chamfer</li><li>fillet</li><li>profile</li></ul> | LF |
 | cut a slot | <ul><li>adaptive</li><li>straightline</li></ul> | LF, VC |
-| broach a hole | | S |
-| broach a corner | | LF |
+| cut a slot on the side of the model | <ul><li>slitting saw</li></ul> | LF, VC |
+| create a shaped hole |<ul><li>profile</li><li>pocket</li><li>broach</li></ul> | S |
 | mill a thread (internal) |<ul><li>tapping</li><li>threadmilling</li></ul>  | LF, S |
-| mill a thread (external) | | LF |
+| mill a thread (external) |<ul><li>threadmilling</li></ul>  | LF |
 | 3d roughing |<ul><li>dropcutter</li><li>waterline</li></ul> | VC |
 | 3d surfacing |<ul><li>dropcutter</li><li>waterline</li></ul> | VC |
-| v-carve / centerline engraving | | VC |
 | Plunge Milling | | VC |
-| Jeweling | | VC |
+| Apply a pattern to a surface |<ul><li>pattern fill</li><li>raster</li><li>jeweling</li></ul>  | VC |
 | Surface Probing | | VC |
 | Corner clearing| <ul><li>pencil</li><li>profile</li><li>broaching</li></ul> | LF, ? |
-|Raster a shape| | ? |
-|Pattern Fill| | VC |
+
 
 # Lathe
 |intent | Strategies | Lampert Type|
 | -- | -- | -- |
 |Reduce stock to model diameter| | VC |
 |Face the stock end to make it square| | VC |
-|Center/Spot drill the end of the stock| | S |
+| Create a drilling 'dimple' |<ul><li>spot-drill</li><li>center-drill</li></ul>  | S |
 |Drill the center of the stock| | S |
 |Turn the profile of the model| | LF |
 |Part the model from the stock| | LF |

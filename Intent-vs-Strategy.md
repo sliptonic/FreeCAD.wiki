@@ -4,7 +4,7 @@ This page is an attempt to separate two ideas that are bound up in the 'operatio
 ## Definitions (working)
 
 ### Intent
-An intent encapsulates the machinists goal to use a specific tool to achieve a specific result
+An intent encapsulates the machinists goal to perform some piece of work which makes the stock more closely approximate the model. Very often the machinist has a specific tool in mind but some intents can be satisfied with multiple strategies.
 
 Examples:
 * Use an endmill to clear a pocket area
@@ -14,7 +14,7 @@ Examples:
 * Use a drill to make a circular hole
 
 ### Strategy
-A strategy is a method employed to achieve an intent.  It takes as input:
+A strategy is a method employing a specific tool to achieve an intent.  It takes as input:
 1. Intent
 2. Tool
 3. Model
@@ -25,9 +25,11 @@ A user should be free to change strategy to produce a different(valid) toolpath 
 
 This section describes user intent as commonly described by 'operations'  It's broken into machining types for clarity.
 Lampert Types:
- VC -- Volume Clearing
- LF -- Line Following
- S -- Spot
+<ul>
+<li>VC -- Volume Clearing</li>
+<li>LF -- Line Following</li>
+<li>S -- Spot</li>
+</ul>
 
 # milling (2D, 2.5D, 3D, 4th axis)
 |intent | Strategies | Lampert Type|

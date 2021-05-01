@@ -1,6 +1,5 @@
 
-| Op              | Strategy        | job       | Generator      | user      |
-|                 |                 | type      | Consumes       | selection |
+| Op              | Strategy        | job type      | Generator Consumes     | user Selection     |
 |-----------------|-----------------|-----------|----------------|-----------|
 | Volume Removal  |                 | 3D/4A     |                |           |
 |                 | Adaptive        |           | solid          | F/WL/FL   |

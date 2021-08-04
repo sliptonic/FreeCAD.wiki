@@ -29,3 +29,7 @@ If it is possible to determine the actual material removed by an operation, the 
 
 # REST shape
 The 'REST' shape is the inverse of the RemovalShape.  It is the material left over.  When calculated, the REST shape becomes the input or Target for a subsequent operation.
+
+# NO-GO Shape.
+This indicates a region that should not be traversed by the tool.  It may indicate a clamp, vise or other obstruction in the machine's working envelope.
+

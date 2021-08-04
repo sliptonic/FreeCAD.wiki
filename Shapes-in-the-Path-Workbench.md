@@ -8,7 +8,7 @@ Target shapes have several subtypes.
 ## Spot Shape
 Spot shapes are single axis actions like Drilling, Boring, helical clearing, tapping, etc.  The are represented as cylinder where the central axis represents the center point of the operation as well as the start and end points.  The diameter of the cylinder indicates the maximum area to remove.  A Spot shape might be drilled with a smaller bit but not a bit larger than the diameter of the cylinder, for example
 
-![](/images/2021-07-27_11-32.png)
+![](images/2021-07-27_11-32.png)
 
 ## Line-Following
 Profile-like operations take as input a line-following target shape. This is represented as one or more faces.  The tool orientation is parallel to the face (perpendicular to the face normal). The faces may be sliced horizontally to indicate the steps down as well as the edges (top and bottom) to follow.

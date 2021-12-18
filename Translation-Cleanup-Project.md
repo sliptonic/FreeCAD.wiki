@@ -163,8 +163,12 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathAdaptiveGui.py
 
 
+***
+
 * Path/PathScripts/PathDeburr.py
 * Path/PathScripts/PathDeburrGui.py
+
+***
 
 * Path/PathScripts/PathDressupTag.py
 * Path/PathScripts/PathDressupTagGui.py
@@ -243,11 +247,17 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathToolLibraryEditor.py
 * Path/PathScripts/PathToolLibraryManager.py
 
+***
+
 * Path/PathScripts/PathVcarve.py
 * Path/PathScripts/PathVcarveGui.py
 
+***
+
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py
+
+***
 
 * Path/PathScripts/PathPost.py
 * Path/PathScripts/PostUtils.py

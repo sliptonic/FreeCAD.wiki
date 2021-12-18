@@ -6,17 +6,18 @@ Technical details about translation are found on [this wiki page](https://wiki.f
 
 
 # SNIPPETS
-`
-from PySide.QtCore import QT_TRANSLATE_NOOP
-translate = FreeCAD.Qt.translate
-`
-`
+
+`from PySide.QtCore import QT_TRANSLATE_NOOP`
+
+`translate = FreeCAD.Qt.translate`
+
+```
 if False:
     PathLog.setLevel(PathLog.Level.DEBUG, PathLog.thisModule())
     PathLog.trackModule(PathLog.thisModule())
 else:
     PathLog.setLevel(PathLog.Level.INFO, PathLog.thisModule())
-`
+```
 
 # Procedure.
 

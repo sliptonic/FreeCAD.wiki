@@ -7,9 +7,9 @@ Technical details about translation are found on [this wiki page](https://wiki.f
 
 # SNIPPETS
 
-`from PySide.QtCore import QT_TRANSLATE_NOOP`
+```from PySide.QtCore import QT_TRANSLATE_NOOP```
 
-`translate = FreeCAD.Qt.translate`
+```translate = FreeCAD.Qt.translate```
 
 ```
 if False:
@@ -41,8 +41,9 @@ run a global search and replace to replace instances of QtCore.QT_TRANSLATE_NOOP
 
 ## PROPERTIES
 Check if any objects add properties. The important part is that the help text uses QT_TRANSLATE_NOOP and the context string is "App::Property"  See example below
-` obj.addProperty("App::PropertyBool", "MyProperty", "PropertyGroup", QT_TRANSLATE_NOOP("App::Property", "This is what My Property does"))
-`
+```
+ obj.addProperty("App::PropertyBool", "MyProperty", "PropertyGroup", QT_TRANSLATE_NOOP("App::Property", "This is what My Property does"))
+```
 
 ## COMMANDS
 Check any commands that are created.  Look for a function like GetResources that returns a dictionary. It should use QT_TRANSLATE_NOOP()  for MenuText and ToolTip
@@ -82,14 +83,14 @@ For Gui and FeatureObjects with comboboxes
 Make sure you haven't broken anything.
 From the command line run
 
-`FreeCADCmd -t TestPathApp` 
+```FreeCADCmd -t TestPathApp```
 and make sure it ends without error 'ok'
 
 Run pylupdate output and check results. The following command run from the Mod directory will extract
 the strings from PathOpGui.py and build the xml in junk.tx.  You can then open this to see results.
 The @default context should be missing or empty.  Check the remaining output to make sure the context looks appropriate.  You can then delete junk.tx. (DON'T COMMIT IT)
 
-`pylupdate5 Path/PathScripts/PathOpGui.py -ts junk.ts`
+```pylupdate5 Path/PathScripts/PathOpGui.py -ts junk.ts```
 
 Launch FreeCAD, switch to Path.  Make sure the UI for your area looks good.
 Go to Edit->Preferences and change language to another.  German is a good choice.  Say 'ok'

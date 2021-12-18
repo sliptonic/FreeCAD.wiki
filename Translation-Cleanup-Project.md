@@ -149,12 +149,11 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ### These are more complicated.  If you find a file you don't know how to handle, move it here.
 
-Path/PathScripts/PathAreaOp.py
-Path/PathScripts/PathCircularHoleBase.py
-Path/PathScripts/PathGui.py
-Path/PathScripts/PathOp.py
-Path/PathScripts/PathOpTools.py
-
+* Path/PathScripts/PathAreaOp.py
+* Path/PathScripts/PathCircularHoleBase.py
+* Path/PathScripts/PathGui.py
+* Path/PathScripts/PathOp.py
+* Path/PathScripts/PathOpTools.py
 
 
 ### The rest should be done in groups as shown below.

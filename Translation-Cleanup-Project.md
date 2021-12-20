@@ -52,12 +52,11 @@ Check any commands that are created.  Look for a function like GetResources that
 ## Check all uses of translate()
 
 ### Translate
-* Transactions
 * User-output to report view
 
 ### Do Not translated
 * Developer oriented error messages should not be translated
-
+* Transactions
 
 ## Regularize Context Strings
 

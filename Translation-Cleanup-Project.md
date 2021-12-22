@@ -122,28 +122,27 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathUtils.py
 * Path/PathScripts/PathHop.py
 * Path/PathScripts/PathGeom.py
-
-
+* Path/PathScripts/PathArray.py
+* Path/PathScripts/PathCollision.py
+* Path/PathScripts/PathFixture.py
+* Path/PathScripts/PathPlane.py
+* Path/PathScripts/PathStock.py
+* Path/PathScripts/PathStop.py
+* Path/PathScripts/PathDressupLeadInOut.py
+* Path/PathScripts/PathSanity.py
+* Path/PathScripts/PathPropertyEditor.py
+* Path/PathScripts/PathIconViewProvider.py
 
 ## The Following are still to be done.
 
 ### These should be quite easy and straightforward.
 
-* Path/PathScripts/PathArray.py
-* Path/PathScripts/PathCollision.py
 * Path/PathScripts/PathDressupAxisMap.py
 * Path/PathScripts/PathDressupDragknife.py
-* Path/PathScripts/PathDressupLeadInOut.py
 * Path/PathScripts/PathDressupZCorrect.py
-* Path/PathScripts/PathFixture.py
-* Path/PathScripts/PathIconViewProvider.py
-* Path/PathScripts/PathPlane.py
-* Path/PathScripts/PathStock.py
-* Path/PathScripts/PathStop.py
 * Path/PathScripts/PathProbe.py
 * Path/PathScripts/PathProbeGui.py
-* Path/PathScripts/PathSanity.py
-* Path/PathScripts/PathPropertyEditor.py
+
 
 
 ### These are more complicated.  If you find a file you don't know how to handle, move it here.

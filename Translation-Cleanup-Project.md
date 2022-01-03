@@ -104,14 +104,17 @@ If everything looks good, Run Black one more time, commit any changes.
 # The Work to be done
 
 
-## The following are complete and a PR is pending or merged.
+## The following are complete
 
 * Path/PathScripts/PathOpGui.py
 * Path/PathScripts/PathProfile.py
 * Path/PathScripts/PathProfileGui.py
 
+## PR is pending
+(5270)
+* Path/PathScripts/PathDressupLeadInOut.py
 
-## The following are complete but a PR has not been submitted yet.
+(5324)
 * Path/InitGui.py
 * Path/PathCommands.py
 * Path/PathScripts/PathCopy.py
@@ -120,18 +123,21 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathCustomGui.py
 * Path/PathScripts/PathUtil.py
 * Path/PathScripts/PathUtils.py
-* Path/PathScripts/PathHop.py
+* Path/PathScripts/PathStock.py
+* Path/PathScripts/PathStop.py
+* Path/PathScripts/PathSanity.py
 * Path/PathScripts/PathGeom.py
+* Path/PathScripts/PathHop.py
 * Path/PathScripts/PathArray.py
 * Path/PathScripts/PathCollision.py
 * Path/PathScripts/PathFixture.py
 * Path/PathScripts/PathPlane.py
-* Path/PathScripts/PathStock.py
-* Path/PathScripts/PathStop.py
-* Path/PathScripts/PathDressupLeadInOut.py
-* Path/PathScripts/PathSanity.py
 * Path/PathScripts/PathPropertyEditor.py
 * Path/PathScripts/PathIconViewProvider.py
+
+
+## The following are complete but a PR has not been submitted yet.
+
 
 ## The Following are still to be done.
 

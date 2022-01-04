@@ -109,12 +109,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathOpGui.py
 * Path/PathScripts/PathProfile.py
 * Path/PathScripts/PathProfileGui.py
-
-## PR is pending
-(5270)
-* Path/PathScripts/PathDressupLeadInOut.py
-
-(5324)
 * Path/InitGui.py
 * Path/PathCommands.py
 * Path/PathScripts/PathCopy.py
@@ -134,33 +128,34 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathPlane.py
 * Path/PathScripts/PathPropertyEditor.py
 * Path/PathScripts/PathIconViewProvider.py
-
-(5330)
 * Path/PathScripts/PathPost.py
 * Path/PathScripts/PostUtils.py
 * Path/PathScripts/post/gcode_pre.py
 * Path/PathScripts/post/grbl_post.py
 * Path/PathScripts/post/marlin_post.py
-
-(5331)
 * Path/PathScripts/PathSetupSheet.py
 * Path/PathScripts/PathSetupSheetGui.py
 * Path/PathScripts/PathSetupSheetOpPrototypeGui.py
 * Path/PathScripts/PathSimpleCopy.py
 * Path/PathScripts/PathSimulatorGui.py
 
-## The following are complete but a PR has not been submitted yet.
+## PR is pending
+(5270)
+* Path/PathScripts/PathDressupLeadInOut.py
 
+
+## The following are complete but a PR has not been submitted yet.
+* Path/PathScripts/PathProbe.py
+* Path/PathScripts/PathProbeGui.py
+* Path/PathScripts/PathDressupAxisMap.py
 
 ## The Following are still to be done.
 
 ### These should be quite easy and straightforward.
 
-* Path/PathScripts/PathDressupAxisMap.py
 * Path/PathScripts/PathDressupDragknife.py
 * Path/PathScripts/PathDressupZCorrect.py
-* Path/PathScripts/PathProbe.py
-* Path/PathScripts/PathProbeGui.py
+
 
 
 

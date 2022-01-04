@@ -142,6 +142,13 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/post/grbl_post.py
 * Path/PathScripts/post/marlin_post.py
 
+(5331)
+* Path/PathScripts/PathSetupSheet.py
+* Path/PathScripts/PathSetupSheetGui.py
+* Path/PathScripts/PathSetupSheetOpPrototypeGui.py
+* Path/PathScripts/PathSimpleCopy.py
+* Path/PathScripts/PathSimulatorGui.py
+
 ## The following are complete but a PR has not been submitted yet.
 
 
@@ -245,14 +252,6 @@ If everything looks good, Run Black one more time, commit any changes.
 
 * Path/PathScripts/PathPropertyBag.py
 * Path/PathScripts/PathPropertyBagGui.py
-
-***
-
-* Path/PathScripts/PathSetupSheet.py
-* Path/PathScripts/PathSetupSheetGui.py
-* Path/PathScripts/PathSetupSheetOpPrototypeGui.py
-* Path/PathScripts/PathSimpleCopy.py
-* Path/PathScripts/PathSimulatorGui.py
 
 ***
 

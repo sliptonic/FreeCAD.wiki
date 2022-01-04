@@ -135,6 +135,12 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathPropertyEditor.py
 * Path/PathScripts/PathIconViewProvider.py
 
+(5330)
+* Path/PathScripts/PathPost.py
+* Path/PathScripts/PostUtils.py
+* Path/PathScripts/post/gcode_pre.py
+* Path/PathScripts/post/grbl_post.py
+* Path/PathScripts/post/marlin_post.py
 
 ## The following are complete but a PR has not been submitted yet.
 
@@ -219,7 +225,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathMillFace.py
 * Path/PathScripts/PathMillFaceGui.py
 
-***
 
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketBase.py
@@ -296,8 +301,3 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ***
 
-* Path/PathScripts/PathPost.py
-* Path/PathScripts/PostUtils.py
-* Path/PathScripts/post/gcode_pre.py
-* Path/PathScripts/post/grbl_post.py
-* Path/PathScripts/post/marlin_post.py

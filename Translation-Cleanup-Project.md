@@ -146,6 +146,11 @@ If everything looks good, Run Black one more time, commit any changes.
 
 
 ## The following are complete but a PR has not been submitted yet.
+
+* Path/PathScripts/PathDeburr.py
+* Path/PathScripts/PathDeburrGui.py
+
+
 * Path/PathScripts/PathProbe.py
 * Path/PathScripts/PathProbeGui.py
 * Path/PathScripts/PathDressupAxisMap.py
@@ -175,10 +180,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathAdaptive.py
 * Path/PathScripts/PathAdaptiveGui.py
 
-***
-
-* Path/PathScripts/PathDeburr.py
-* Path/PathScripts/PathDeburrGui.py
 
 ***
 

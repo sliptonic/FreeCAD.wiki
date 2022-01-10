@@ -138,10 +138,11 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathSetupSheetOpPrototypeGui.py
 * Path/PathScripts/PathSimpleCopy.py
 * Path/PathScripts/PathSimulatorGui.py
+* Path/PathScripts/PathDressupLeadInOut.py
+
 
 ## PR is pending
-(5270)
-* Path/PathScripts/PathDressupLeadInOut.py
+
 
 
 ## The following are complete but a PR has not been submitted yet.

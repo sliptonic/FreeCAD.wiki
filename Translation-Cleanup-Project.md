@@ -48,6 +48,8 @@ Check if any objects add properties. The important part is that the help text us
 ## COMMANDS
 Check any commands that are created.  Look for a function like GetResources that returns a dictionary. It should use QT_TRANSLATE_NOOP()  for MenuText and ToolTip
 
+Context Strings in Commands MUST match the command name.
+
 
 ## Check all uses of translate()
 

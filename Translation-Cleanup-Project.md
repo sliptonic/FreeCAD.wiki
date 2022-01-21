@@ -141,6 +141,7 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathSimpleCopy.py
 * Path/PathScripts/PathSimulatorGui.py
 * Path/PathScripts/PathDressupLeadInOut.py
+* Path/PathScripts/PathDressupDragknife.py
 
 
 ## PR is pending
@@ -167,7 +168,7 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ### These should be quite easy and straightforward.
 
-* Path/PathScripts/PathDressupDragknife.py
+
 * Path/PathScripts/PathDressupZCorrect.py
 
 

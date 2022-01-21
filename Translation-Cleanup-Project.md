@@ -159,20 +159,11 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ## The following are complete but a PR has not been submitted yet.
 
+* Path/PathScripts/PathDressupZCorrect.py  bug/translationDressup
+* Path/PathScripts/PathDressupAxisMap.py   bug/translationDressup
 
-
-
-* Path/PathScripts/PathDressupAxisMap.py
 
 ## The Following are still to be done.
-
-### These should be quite easy and straightforward.
-
-
-* Path/PathScripts/PathDressupZCorrect.py
-
-
-
 
 ### These are more complicated.  If you find a file you don't know how to handle, move it here.
 

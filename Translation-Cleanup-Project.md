@@ -157,14 +157,15 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathProbe.py
 * Path/PathScripts/PathProbeGui.py
 
-## The following are complete but a PR has not been submitted yet.
+(5411)
+* Path/PathScripts/PathDressupZCorrect.py  
+* Path/PathScripts/PathDressupAxisMap.py
+* Path/PathScripts/PathVcarve.py
+* Path/PathScripts/PathVcarveGui.py
+* Path/PathScripts/PathDrilling.py 
+* Path/PathScripts/PathDrillingGui.py
 
-* Path/PathScripts/PathDressupZCorrect.py  bug/translationDressup
-* Path/PathScripts/PathDressupAxisMap.py   bug/translationDressup
-* Path/PathScripts/PathVcarve.py   bug/translationDressup
-* Path/PathScripts/PathVcarveGui.py   bug/translationDressup
-* Path/PathScripts/PathDrilling.py   bug/translationDressup
-* Path/PathScripts/PathDrillingGui.py   bug/translationDressup
+## The following are complete but a PR has not been submitted yet.
 
 
 ## The Following are still to be done.
@@ -184,7 +185,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathAdaptive.py
 * Path/PathScripts/PathAdaptiveGui.py
 
-
 ***
 
 * Path/PathScripts/PathDressupTag.py
@@ -198,10 +198,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathDressupPathBoundary.py
 * Path/PathScripts/PathDressupPathBoundaryGui.py
 * Path/PathScripts/PathDressupRampEntry.py
-
-***
-
-
 
 ***
 
@@ -285,6 +281,3 @@ If everything looks good, Run Black one more time, commit any changes.
 
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py
-
-***
-

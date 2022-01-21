@@ -149,14 +149,18 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathHelixGui.py
 * Path/PathScripts/PathGui.py
 
-## The following are complete but a PR has not been submitted yet.
-
+(5410)
 * Path/PathScripts/PathDeburr.py
 * Path/PathScripts/PathDeburrGui.py
-
-
+* Path/PathScripts/PathInspect.py
 * Path/PathScripts/PathProbe.py
 * Path/PathScripts/PathProbeGui.py
+
+## The following are complete but a PR has not been submitted yet.
+
+
+
+
 * Path/PathScripts/PathDressupAxisMap.py
 
 ## The Following are still to be done.
@@ -217,11 +221,6 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ***
 
-
-* Path/PathScripts/PathInspect.py
-
-***
-
 * Path/PathScripts/PathJob.py
 * Path/PathScripts/PathJobCmd.py
 * Path/PathScripts/PathJobDlg.py
@@ -231,7 +230,6 @@ If everything looks good, Run Black one more time, commit any changes.
 
 * Path/PathScripts/PathMillFace.py
 * Path/PathScripts/PathMillFaceGui.py
-
 
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketBase.py

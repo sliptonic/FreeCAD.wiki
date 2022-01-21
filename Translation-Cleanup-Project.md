@@ -163,6 +163,9 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathDressupAxisMap.py   bug/translationDressup
 * Path/PathScripts/PathVcarve.py   bug/translationDressup
 * Path/PathScripts/PathVcarveGui.py   bug/translationDressup
+* Path/PathScripts/PathDrilling.py   bug/translationDressup
+* Path/PathScripts/PathDrillingGui.py   bug/translationDressup
+
 
 ## The Following are still to be done.
 
@@ -198,8 +201,7 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ***
 
-* Path/PathScripts/PathDrilling.py
-* Path/PathScripts/PathDrillingGui.py
+
 
 ***
 

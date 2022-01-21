@@ -161,7 +161,8 @@ If everything looks good, Run Black one more time, commit any changes.
 
 * Path/PathScripts/PathDressupZCorrect.py  bug/translationDressup
 * Path/PathScripts/PathDressupAxisMap.py   bug/translationDressup
-
+* Path/PathScripts/PathVcarve.py   bug/translationDressup
+* Path/PathScripts/PathVcarveGui.py   bug/translationDressup
 
 ## The Following are still to be done.
 
@@ -277,11 +278,6 @@ If everything looks good, Run Black one more time, commit any changes.
 
 * Path/PathScripts/PathToolLibraryEditor.py
 * Path/PathScripts/PathToolLibraryManager.py
-
-***
-
-* Path/PathScripts/PathVcarve.py
-* Path/PathScripts/PathVcarveGui.py
 
 ***
 

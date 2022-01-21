@@ -167,6 +167,10 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ## The following are complete but a PR has not been submitted yet.
 
+    bug/translationEngrave
+* Path/PathScripts/PathEngrave.py
+* Path/PathScripts/PathEngraveBase.py
+* Path/PathScripts/PathEngraveGui.py
 
 ## The Following are still to be done.
 
@@ -198,12 +202,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathDressupPathBoundary.py
 * Path/PathScripts/PathDressupPathBoundaryGui.py
 * Path/PathScripts/PathDressupRampEntry.py
-
-***
-
-* Path/PathScripts/PathEngrave.py
-* Path/PathScripts/PathEngraveBase.py
-* Path/PathScripts/PathEngraveGui.py
 
 ***
 

@@ -144,8 +144,10 @@ If everything looks good, Run Black one more time, commit any changes.
 
 
 ## PR is pending
-
-
+(5405)
+* Path/PathScripts/PathHelix.py
+* Path/PathScripts/PathHelixGui.py
+* Path/PathScripts/PathGui.py
 
 ## The following are complete but a PR has not been submitted yet.
 
@@ -171,7 +173,7 @@ If everything looks good, Run Black one more time, commit any changes.
 
 * Path/PathScripts/PathAreaOp.py
 * Path/PathScripts/PathCircularHoleBase.py
-* Path/PathScripts/PathGui.py
+
 * Path/PathScripts/PathOp.py
 * Path/PathScripts/PathOpTools.py
 
@@ -215,8 +217,7 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ***
 
-* Path/PathScripts/PathHelix.py
-* Path/PathScripts/PathHelixGui.py
+
 * Path/PathScripts/PathInspect.py
 
 ***

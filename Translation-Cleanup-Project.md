@@ -175,7 +175,9 @@ If everything looks good, Run Black one more time, commit any changes.
 
 ## The following are complete but a PR has not been submitted yet.
 
-
+bug/translationThreadmill
+* Path/PathScripts/PathThreadMilling.py
+* Path/PathScripts/PathThreadMillingGui.py
 
 ## The Following are still to be done.
 
@@ -239,9 +241,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathSurface.py
 * Path/PathScripts/PathSurfaceGui.py
 * Path/PathScripts/PathSurfaceSupport.py
-***
-* Path/PathScripts/PathThreadMilling.py
-* Path/PathScripts/PathThreadMillingGui.py
 ***
 * Path/PathScripts/PathToolBit.py
 * Path/PathScripts/PathToolBitCmd.py

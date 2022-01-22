@@ -182,6 +182,12 @@ bug/translationThreadmill
 * Path/PathScripts/PathAdaptive.py
 * Path/PathScripts/PathAdaptiveGui.py
 * Path/PathScripts/PathPreferencesAdvanced.py
+* Path/PathScripts/PathToolBit.py
+* Path/PathScripts/PathToolBitCmd.py
+* Path/PathScripts/PathToolBitEdit.py
+* Path/PathScripts/PathToolBitGui.py
+* Path/PathScripts/PathToolBitLibraryCmd.py
+* Path/PathScripts/PathToolBitLibraryGui.py
 
 ## The Following are still to be done.
 
@@ -233,13 +239,6 @@ bug/translationThreadmill
 * Path/PathScripts/PathSurface.py
 * Path/PathScripts/PathSurfaceGui.py
 * Path/PathScripts/PathSurfaceSupport.py
-***
-* Path/PathScripts/PathToolBit.py
-* Path/PathScripts/PathToolBitCmd.py
-* Path/PathScripts/PathToolBitEdit.py
-* Path/PathScripts/PathToolBitGui.py
-* Path/PathScripts/PathToolBitLibraryCmd.py
-* Path/PathScripts/PathToolBitLibraryGui.py
 ***
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py

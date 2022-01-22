@@ -181,7 +181,7 @@ bug/translationThreadmill
 * Path/PathScripts/PathToolLibraryManager.py
 * Path/PathScripts/PathAdaptive.py
 * Path/PathScripts/PathAdaptiveGui.py
-
+* Path/PathScripts/PathPreferencesAdvanced.py
 
 ## The Following are still to be done.
 
@@ -218,7 +218,7 @@ bug/translationThreadmill
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketGui.py
 ***
-* Path/PathScripts/PathPreferencesAdvanced.py
+
 * Path/PathScripts/PathPreferencesPathDressup.py
 * Path/PathScripts/PathProfileContourGui.py
 * Path/PathScripts/PathProfileEdgesGui.py

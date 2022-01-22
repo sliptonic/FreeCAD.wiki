@@ -180,6 +180,8 @@ bug/translationThreadmill
 * Path/PathScripts/PathThreadMillingGui.py
 * Path/PathScripts/PathToolController.py
 * Path/PathScripts/PathToolControllerGui.py
+* Path/PathScripts/PathToolLibraryEditor.py
+* Path/PathScripts/PathToolLibraryManager.py
 
 ## The Following are still to be done.
 
@@ -251,8 +253,7 @@ bug/translationThreadmill
 * Path/PathScripts/PathToolBitLibraryCmd.py
 * Path/PathScripts/PathToolBitLibraryGui.py
 ***
-* Path/PathScripts/PathToolLibraryEditor.py
-* Path/PathScripts/PathToolLibraryManager.py
+
 ***
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py

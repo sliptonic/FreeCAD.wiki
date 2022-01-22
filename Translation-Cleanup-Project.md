@@ -179,6 +179,9 @@ bug/translationThreadmill
 * Path/PathScripts/PathToolControllerGui.py
 * Path/PathScripts/PathToolLibraryEditor.py
 * Path/PathScripts/PathToolLibraryManager.py
+* Path/PathScripts/PathAdaptive.py
+* Path/PathScripts/PathAdaptiveGui.py
+
 
 ## The Following are still to be done.
 
@@ -193,36 +196,24 @@ bug/translationThreadmill
 
 ### The rest should be done in groups as shown below.
     
-
-* Path/PathScripts/PathAdaptive.py
-* Path/PathScripts/PathAdaptiveGui.py
-
 ***
-
 * Path/PathScripts/PathDressupTag.py
 * Path/PathScripts/PathDressupTagGui.py
 * Path/PathScripts/PathDressupTagPreferences.py
 * Path/PathScripts/PathDressupHoldingTags.py
-
 ***
-
 * Path/PathScripts/PathDressupDogbone.py
 * Path/PathScripts/PathDressupPathBoundary.py
 * Path/PathScripts/PathDressupPathBoundaryGui.py
 * Path/PathScripts/PathDressupRampEntry.py
-
 ***
-
 * Path/PathScripts/PathFeatureExtensions.py
 * Path/PathScripts/PathFeatureExtensionsGui.py
-
 ***
-
 * Path/PathScripts/PathJob.py
 * Path/PathScripts/PathJobCmd.py
 * Path/PathScripts/PathJobDlg.py
 * Path/PathScripts/PathJobGui.py
-
 ***
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketGui.py
@@ -249,8 +240,6 @@ bug/translationThreadmill
 * Path/PathScripts/PathToolBitGui.py
 * Path/PathScripts/PathToolBitLibraryCmd.py
 * Path/PathScripts/PathToolBitLibraryGui.py
-***
-
 ***
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py

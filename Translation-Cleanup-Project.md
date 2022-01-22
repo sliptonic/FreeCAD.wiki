@@ -178,6 +178,8 @@ If everything looks good, Run Black one more time, commit any changes.
 bug/translationThreadmill
 * Path/PathScripts/PathThreadMilling.py
 * Path/PathScripts/PathThreadMillingGui.py
+* Path/PathScripts/PathToolController.py
+* Path/PathScripts/PathToolControllerGui.py
 
 ## The Following are still to be done.
 
@@ -248,9 +250,6 @@ bug/translationThreadmill
 * Path/PathScripts/PathToolBitGui.py
 * Path/PathScripts/PathToolBitLibraryCmd.py
 * Path/PathScripts/PathToolBitLibraryGui.py
-***
-* Path/PathScripts/PathToolController.py
-* Path/PathScripts/PathToolControllerGui.py
 ***
 * Path/PathScripts/PathToolLibraryEditor.py
 * Path/PathScripts/PathToolLibraryManager.py

@@ -142,20 +142,17 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathSimulatorGui.py
 * Path/PathScripts/PathDressupLeadInOut.py
 * Path/PathScripts/PathDressupDragknife.py
-
+* Path/PathScripts/PathDeburr.py
+* Path/PathScripts/PathDeburrGui.py
+* Path/PathScripts/PathInspect.py
+* Path/PathScripts/PathProbe.py
+* Path/PathScripts/PathProbeGui.py
 
 ## PR is pending
 (5405)
 * Path/PathScripts/PathHelix.py
 * Path/PathScripts/PathHelixGui.py
 * Path/PathScripts/PathGui.py
-
-(5410)
-* Path/PathScripts/PathDeburr.py
-* Path/PathScripts/PathDeburrGui.py
-* Path/PathScripts/PathInspect.py
-* Path/PathScripts/PathProbe.py
-* Path/PathScripts/PathProbeGui.py
 
 (5411)
 * Path/PathScripts/PathDressupZCorrect.py  
@@ -165,12 +162,20 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathDrilling.py 
 * Path/PathScripts/PathDrillingGui.py
 
-## The following are complete but a PR has not been submitted yet.
-
-    bug/translationEngrave
+(5421)
 * Path/PathScripts/PathEngrave.py
 * Path/PathScripts/PathEngraveBase.py
 * Path/PathScripts/PathEngraveGui.py
+* Path/PathScripts/PathMillFace.py
+* Path/PathScripts/PathMillFaceGui.py
+* Path/PathScripts/PathPocketBase.py
+* Path/PathScripts/PathPocketBaseGui.py
+* Path/PathScripts/PathPocketShape.py
+* Path/PathScripts/PathPocketShapeGui.py
+
+## The following are complete but a PR has not been submitted yet.
+
+
 
 ## The Following are still to be done.
 
@@ -216,66 +221,40 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathJobGui.py
 
 ***
-
-* Path/PathScripts/PathMillFace.py
-* Path/PathScripts/PathMillFaceGui.py
-
 * Path/PathScripts/PathPocket.py
-* Path/PathScripts/PathPocketBase.py
-* Path/PathScripts/PathPocketBaseGui.py
 * Path/PathScripts/PathPocketGui.py
-* Path/PathScripts/PathPocketShape.py
-* Path/PathScripts/PathPocketShapeGui.py
-
 ***
-
 * Path/PathScripts/PathPreferencesAdvanced.py
 * Path/PathScripts/PathPreferencesPathDressup.py
 * Path/PathScripts/PathProfileContourGui.py
 * Path/PathScripts/PathProfileEdgesGui.py
 * Path/PathScripts/PathProfileFacesGui.py
-
 ***
-
 * Path/PathScripts/PathPropertyBag.py
 * Path/PathScripts/PathPropertyBagGui.py
-
 ***
-
 * Path/PathScripts/PathSlot.py
 * Path/PathScripts/PathSlotGui.py
-
 ***
-
 * Path/PathScripts/PathSurface.py
 * Path/PathScripts/PathSurfaceGui.py
 * Path/PathScripts/PathSurfaceSupport.py
-
 ***
-
 * Path/PathScripts/PathThreadMilling.py
 * Path/PathScripts/PathThreadMillingGui.py
-
 ***
-
 * Path/PathScripts/PathToolBit.py
 * Path/PathScripts/PathToolBitCmd.py
 * Path/PathScripts/PathToolBitEdit.py
 * Path/PathScripts/PathToolBitGui.py
 * Path/PathScripts/PathToolBitLibraryCmd.py
 * Path/PathScripts/PathToolBitLibraryGui.py
-
 ***
-
 * Path/PathScripts/PathToolController.py
 * Path/PathScripts/PathToolControllerGui.py
-
 ***
-
 * Path/PathScripts/PathToolLibraryEditor.py
 * Path/PathScripts/PathToolLibraryManager.py
-
 ***
-
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py

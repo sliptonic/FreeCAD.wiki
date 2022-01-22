@@ -150,17 +150,14 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathHelix.py
 * Path/PathScripts/PathHelixGui.py
 * Path/PathScripts/PathGui.py
-
-
-## PR is pending
-
-(5411)
 * Path/PathScripts/PathDressupZCorrect.py  
 * Path/PathScripts/PathDressupAxisMap.py
 * Path/PathScripts/PathVcarve.py
 * Path/PathScripts/PathVcarveGui.py
 * Path/PathScripts/PathDrilling.py 
 * Path/PathScripts/PathDrillingGui.py
+
+## PR is pending
 
 (5421)
 * Path/PathScripts/PathEngrave.py

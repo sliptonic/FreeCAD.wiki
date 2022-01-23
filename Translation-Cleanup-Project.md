@@ -170,9 +170,7 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathPocketShape.py
 * Path/PathScripts/PathPocketShapeGui.py
 
-## The following are complete but a PR has not been submitted yet.
-
-bug/translationThreadmill
+(5422)
 * Path/PathScripts/PathThreadMilling.py
 * Path/PathScripts/PathThreadMillingGui.py
 * Path/PathScripts/PathToolController.py
@@ -188,6 +186,9 @@ bug/translationThreadmill
 * Path/PathScripts/PathToolBitGui.py
 * Path/PathScripts/PathToolBitLibraryCmd.py
 * Path/PathScripts/PathToolBitLibraryGui.py
+
+## The following are complete but a PR has not been submitted yet.
+
 
 ## The Following are still to be done.
 

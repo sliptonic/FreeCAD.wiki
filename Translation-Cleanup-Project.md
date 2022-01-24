@@ -209,10 +209,8 @@ bug/translationjob
 
 * Path/PathScripts/PathAreaOp.py
 * Path/PathScripts/PathCircularHoleBase.py
-
 * Path/PathScripts/PathOp.py
 * Path/PathScripts/PathOpTools.py
-
 
 ### The rest should be done in groups as shown below.
     

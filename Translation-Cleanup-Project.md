@@ -202,6 +202,10 @@ bug/translationjob
 * Path/PathScripts/PathDressupPathBoundary.py
 * Path/PathScripts/PathDressupPathBoundaryGui.py
 * Path/PathScripts/PathDressupRampEntry.py
+* Path/PathScripts/PathDressupTag.py
+* Path/PathScripts/PathDressupTagGui.py
+* Path/PathScripts/PathDressupTagPreferences.py
+* Path/PathScripts/PathDressupHoldingTags.py
 
 ## The Following are still to be done.
 
@@ -214,11 +218,6 @@ bug/translationjob
 
 ### The rest should be done in groups as shown below.
     
-***
-* Path/PathScripts/PathDressupTag.py
-* Path/PathScripts/PathDressupTagGui.py
-* Path/PathScripts/PathDressupTagPreferences.py
-* Path/PathScripts/PathDressupHoldingTags.py
 ***
 * Path/PathScripts/PathFeatureExtensions.py
 * Path/PathScripts/PathFeatureExtensionsGui.py

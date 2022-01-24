@@ -185,7 +185,8 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathPocketBaseGui.py
 * Path/PathScripts/PathPocketShape.py
 * Path/PathScripts/PathPocketShapeGui.py
-
+* Path/PathScripts/PathPocket.py
+* Path/PathScripts/PathPocketGui.py
 
 
 ## The following are complete but a PR has not been submitted yet.
@@ -220,9 +221,6 @@ bug/translationjob
 
 ### The rest should be done in groups as shown below.
     
-***
-* Path/PathScripts/PathPocket.py
-* Path/PathScripts/PathPocketGui.py
 ***
 * Path/PathScripts/PathPropertyBag.py
 * Path/PathScripts/PathPropertyBagGui.py

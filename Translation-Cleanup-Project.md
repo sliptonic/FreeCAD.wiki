@@ -156,21 +156,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathVcarveGui.py
 * Path/PathScripts/PathDrilling.py 
 * Path/PathScripts/PathDrillingGui.py
-
-## PR is pending
-
-(5421)
-* Path/PathScripts/PathEngrave.py
-* Path/PathScripts/PathEngraveBase.py
-* Path/PathScripts/PathEngraveGui.py
-* Path/PathScripts/PathMillFace.py
-* Path/PathScripts/PathMillFaceGui.py
-* Path/PathScripts/PathPocketBase.py
-* Path/PathScripts/PathPocketBaseGui.py
-* Path/PathScripts/PathPocketShape.py
-* Path/PathScripts/PathPocketShapeGui.py
-
-(5422)
 * Path/PathScripts/PathThreadMilling.py
 * Path/PathScripts/PathThreadMillingGui.py
 * Path/PathScripts/PathToolController.py
@@ -186,6 +171,22 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathToolBitGui.py
 * Path/PathScripts/PathToolBitLibraryCmd.py
 * Path/PathScripts/PathToolBitLibraryGui.py
+
+
+## PR is pending
+
+(5421)
+* Path/PathScripts/PathEngrave.py
+* Path/PathScripts/PathEngraveBase.py
+* Path/PathScripts/PathEngraveGui.py
+* Path/PathScripts/PathMillFace.py
+* Path/PathScripts/PathMillFaceGui.py
+* Path/PathScripts/PathPocketBase.py
+* Path/PathScripts/PathPocketBaseGui.py
+* Path/PathScripts/PathPocketShape.py
+* Path/PathScripts/PathPocketShapeGui.py
+
+
 
 ## The following are complete but a PR has not been submitted yet.
 

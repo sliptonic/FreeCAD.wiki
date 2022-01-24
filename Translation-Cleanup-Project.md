@@ -206,6 +206,8 @@ bug/translationjob
 * Path/PathScripts/PathDressupTagGui.py
 * Path/PathScripts/PathDressupTagPreferences.py
 * Path/PathScripts/PathDressupHoldingTags.py
+* Path/PathScripts/PathFeatureExtensions.py
+* Path/PathScripts/PathFeatureExtensionsGui.py
 
 ## The Following are still to be done.
 
@@ -218,9 +220,6 @@ bug/translationjob
 
 ### The rest should be done in groups as shown below.
     
-***
-* Path/PathScripts/PathFeatureExtensions.py
-* Path/PathScripts/PathFeatureExtensionsGui.py
 ***
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketGui.py

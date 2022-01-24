@@ -189,7 +189,11 @@ If everything looks good, Run Black one more time, commit any changes.
 
 
 ## The following are complete but a PR has not been submitted yet.
-
+bug/translationjob
+* Path/PathScripts/PathJob.py
+* Path/PathScripts/PathJobCmd.py
+* Path/PathScripts/PathJobDlg.py
+* Path/PathScripts/PathJobGui.py
 
 ## The Following are still to be done.
 
@@ -217,11 +221,6 @@ If everything looks good, Run Black one more time, commit any changes.
 ***
 * Path/PathScripts/PathFeatureExtensions.py
 * Path/PathScripts/PathFeatureExtensionsGui.py
-***
-* Path/PathScripts/PathJob.py
-* Path/PathScripts/PathJobCmd.py
-* Path/PathScripts/PathJobDlg.py
-* Path/PathScripts/PathJobGui.py
 ***
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketGui.py

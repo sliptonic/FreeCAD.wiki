@@ -194,6 +194,10 @@ bug/translationjob
 * Path/PathScripts/PathJobCmd.py
 * Path/PathScripts/PathJobDlg.py
 * Path/PathScripts/PathJobGui.py
+* Path/PathScripts/PathPreferencesPathDressup.py
+* Path/PathScripts/PathProfileContourGui.py
+* Path/PathScripts/PathProfileEdgesGui.py
+* Path/PathScripts/PathProfileFacesGui.py
 
 ## The Following are still to be done.
 
@@ -226,10 +230,8 @@ bug/translationjob
 * Path/PathScripts/PathPocketGui.py
 ***
 
-* Path/PathScripts/PathPreferencesPathDressup.py
-* Path/PathScripts/PathProfileContourGui.py
-* Path/PathScripts/PathProfileEdgesGui.py
-* Path/PathScripts/PathProfileFacesGui.py
+
+
 ***
 * Path/PathScripts/PathPropertyBag.py
 * Path/PathScripts/PathPropertyBagGui.py

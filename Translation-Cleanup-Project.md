@@ -198,6 +198,10 @@ bug/translationjob
 * Path/PathScripts/PathProfileContourGui.py
 * Path/PathScripts/PathProfileEdgesGui.py
 * Path/PathScripts/PathProfileFacesGui.py
+* Path/PathScripts/PathDressupDogbone.py
+* Path/PathScripts/PathDressupPathBoundary.py
+* Path/PathScripts/PathDressupPathBoundaryGui.py
+* Path/PathScripts/PathDressupRampEntry.py
 
 ## The Following are still to be done.
 
@@ -218,20 +222,11 @@ bug/translationjob
 * Path/PathScripts/PathDressupTagPreferences.py
 * Path/PathScripts/PathDressupHoldingTags.py
 ***
-* Path/PathScripts/PathDressupDogbone.py
-* Path/PathScripts/PathDressupPathBoundary.py
-* Path/PathScripts/PathDressupPathBoundaryGui.py
-* Path/PathScripts/PathDressupRampEntry.py
-***
 * Path/PathScripts/PathFeatureExtensions.py
 * Path/PathScripts/PathFeatureExtensionsGui.py
 ***
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketGui.py
-***
-
-
-
 ***
 * Path/PathScripts/PathPropertyBag.py
 * Path/PathScripts/PathPropertyBagGui.py

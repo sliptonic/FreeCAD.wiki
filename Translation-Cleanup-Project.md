@@ -171,11 +171,6 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathToolBitGui.py
 * Path/PathScripts/PathToolBitLibraryCmd.py
 * Path/PathScripts/PathToolBitLibraryGui.py
-
-
-## PR is pending
-
-(5421)
 * Path/PathScripts/PathEngrave.py
 * Path/PathScripts/PathEngraveBase.py
 * Path/PathScripts/PathEngraveGui.py
@@ -187,6 +182,8 @@ If everything looks good, Run Black one more time, commit any changes.
 * Path/PathScripts/PathPocketShapeGui.py
 * Path/PathScripts/PathPocket.py
 * Path/PathScripts/PathPocketGui.py
+
+## PR is pending
 
 #5436
 bug/translationjob

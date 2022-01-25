@@ -213,6 +213,9 @@ bug/translationAreaOp
 * Path/PathScripts/PathCircularHoleBase.py
 * Path/PathScripts/PathOp.py
 * Path/PathScripts/PathOpTools.py
+* Path/PathScripts/PathSurface.py
+* Path/PathScripts/PathSurfaceGui.py
+* Path/PathScripts/PathSurfaceSupport.py
 
 ## The Following are still to be done.
    
@@ -222,10 +225,6 @@ bug/translationAreaOp
 ***
 * Path/PathScripts/PathSlot.py
 * Path/PathScripts/PathSlotGui.py
-***
-* Path/PathScripts/PathSurface.py
-* Path/PathScripts/PathSurfaceGui.py
-* Path/PathScripts/PathSurfaceSupport.py
 ***
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py

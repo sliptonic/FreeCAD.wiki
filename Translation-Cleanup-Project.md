@@ -216,6 +216,8 @@ bug/translationAreaOp
 * Path/PathScripts/PathSurface.py
 * Path/PathScripts/PathSurfaceGui.py
 * Path/PathScripts/PathSurfaceSupport.py
+* Path/PathScripts/PathWaterline.py
+* Path/PathScripts/PathWaterlineGui.py
 
 ## The Following are still to be done.
    
@@ -226,5 +228,3 @@ bug/translationAreaOp
 * Path/PathScripts/PathSlot.py
 * Path/PathScripts/PathSlotGui.py
 ***
-* Path/PathScripts/PathWaterline.py
-* Path/PathScripts/PathWaterlineGui.py

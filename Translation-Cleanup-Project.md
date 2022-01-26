@@ -218,13 +218,10 @@ bug/translationAreaOp
 * Path/PathScripts/PathSurfaceSupport.py
 * Path/PathScripts/PathWaterline.py
 * Path/PathScripts/PathWaterlineGui.py
+* Path/PathScripts/PathPropertyBag.py
+* Path/PathScripts/PathPropertyBagGui.py
 
 ## The Following are still to be done.
    
-***
-* Path/PathScripts/PathPropertyBag.py
-* Path/PathScripts/PathPropertyBagGui.py
-***
 * Path/PathScripts/PathSlot.py
 * Path/PathScripts/PathSlotGui.py
-***

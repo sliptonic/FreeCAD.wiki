@@ -205,10 +205,7 @@ bug/translationjob
 * Path/PathScripts/PathDressupHoldingTags.py
 * Path/PathScripts/PathFeatureExtensions.py
 * Path/PathScripts/PathFeatureExtensionsGui.py
-
-## The following are complete but a PR has not been submitted yet.
-
-bug/translationAreaOp
+(5442)
 * Path/PathScripts/PathAreaOp.py
 * Path/PathScripts/PathCircularHoleBase.py
 * Path/PathScripts/PathOp.py
@@ -221,6 +218,7 @@ bug/translationAreaOp
 * Path/PathScripts/PathPropertyBag.py
 * Path/PathScripts/PathPropertyBagGui.py
 
+## The following are complete but a PR has not been submitted yet.
 ## The Following are still to be done.
    
 * Path/PathScripts/PathSlot.py

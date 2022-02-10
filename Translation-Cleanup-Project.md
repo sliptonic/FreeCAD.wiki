@@ -101,6 +101,8 @@ Strings may not be translated, and will not be translated if the context string 
 
 If everything looks good, Run Black one more time, commit any changes.
 
+Changes that require correct context strings to be tested need the .ts file to be updated.  This is an xml file that can be edited by hand for testing.  one per language.  After editing, run lrelease on the file to generate a .qm file.  Then a full build.  Now the translated strings with context should be available to the translate() call.
+
 
 
 # The Work to be done

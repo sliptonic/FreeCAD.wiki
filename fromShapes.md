@@ -6,7 +6,9 @@ Returns a Path object from a list of shapes
 
 * shapes: input list of shapes.
 
-* start (Vector()): optional start position.
+* start (Vector()): optional start position. feed start position, and also serves as a hint of path entry.
+
+* return_end (False): if True, returns tuple (path, endPosition).
 
 * arc_plane(1): 0=None,1=Auto,2=XY,3=ZX,4=YZ,5=Variable. Arc drawing plane, corresponding to G17, G18, and G19.
 If not 'None', the output wires will be transformed to align with the selected plane,

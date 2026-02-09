@@ -1,3 +1,6 @@
+[🏠 Home](../Home.md) | [📋 Current State](README.md) | [📖 API Reference](../PathArea-API-Reference.md)
+
+---
 
 # Current Dressups
 

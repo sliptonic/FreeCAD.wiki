@@ -1,4 +1,10 @@
-# Background
+[🏠 Home](Home.md) | [📋 Current State](Current-State/README.md) | [📖 API Reference](PathArea-API-Reference.md)
+
+---
+
+# PathArea Complete Guide
+
+## Background
 PathArea is a wrapper for libarea written by user Realthunder.  LibArea is an implementation of the clipper lib for polygon offsetting.  ClipperLib was written by Angus Johnson.
 
 ## threads and links
@@ -14,19 +20,19 @@ The [original pull Request](https://github.com/FreeCAD/FreeCAD/pull/460) on gith
 
 [Main Site](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/_Body.htm)
 
-[types of booleans](https://goo.gl/Gj8RUu)
+[types of booleans](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Types/ClipType.htm)
 
-[fill type](https://goo.gl/5pYQQP)
+[fill type](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Types/PolyFillType.htm)
 
-[simplify pologons](https://goo.gl/Mh9XK1)  
+[simplify polygons](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Functions/SimplifyPolygon.htm)
 
-[distance](https://goo.gl/jox3JY)
+[distance](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Functions/CleanPolygon.htm)
 
-[ClipperOffset end type](https://goo.gl/tj7gkX)
+[ClipperOffset end type](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Types/EndType.htm)
 
-[Round joint precision](https://goo.gl/4odfQh)
+[Round joint precision](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Classes/ClipperOffset/Properties/ArcTolerance.htm)
 
-[Miter limit for joint type Miter](https://goo.gl/K8xX9h)
+[Miter limit for joint type Miter](http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Classes/ClipperOffset/Properties/MiterLimit.htm)
 
 
 # Simple Samples
@@ -77,9 +83,9 @@ get a list of supported parameters and their descriptions.
 
 * FitArcs(true): Enable arc fitting
 
-* Simplify(false): Simplify polygons after operation. See https://goo.gl/Mh9XK1
+* Simplify(false): Simplify polygons after operation. See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Functions/SimplifyPolygon.htm
 
-* CleanDistance(0.0): Clean polygon smaller than this distance. See https://goo.gl/jox3JY
+* CleanDistance(0.0): Clean polygon smaller than this distance. See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Functions/CleanPolygon.htm
 
 * Accuracy(0.01): Arc fitting accuracy
 
@@ -112,11 +118,11 @@ urge to close open wires.
 * Deflection(0.01): Deflection for non circular curve discretization. It also also used for
 discretizing circular wires when you 'Explode' the shape for wire operations
 
-* SubjectFill(0): 0=NonZero,1=EvenOdd,2=Positive,3=Negative. ClipperLib subject fill type. 
-See https://goo.gl/5pYQQP
+* SubjectFill(0): 0=NonZero,1=EvenOdd,2=Positive,3=Negative. ClipperLib subject fill type.
+See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Types/PolyFillType.htm
 
-* ClipFill(0): 0=NonZero,1=EvenOdd,2=Positive,3=Negative. ClipperLib clip fill type. 
-See https://goo.gl/5pYQQP
+* ClipFill(0): 0=NonZero,1=EvenOdd,2=Positive,3=Negative. ClipperLib clip fill type.
+See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Types/PolyFillType.htm
 
 * Offset(0.0): Offset value, positive for expansion, negative for shrinking
 
@@ -124,16 +130,16 @@ See https://goo.gl/5pYQQP
 
 * Stepover(0.0): Cutter diameter to step over on each pass. If =0, use Offset
 
-* JoinType(0): 0=Round,1=Square,2=Miter. ClipperOffset join type. 
-See https://goo.gl/4odfQh
+* JoinType(0): 0=Round,1=Square,2=Miter. ClipperOffset join type.
+See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Types/JoinType.htm
 
-* EndType(0): 0=OpenRound,1=ClosedPolygon,2=ClosedLine,3=OpenSquare,4=OpenButt. 
-ClipperOffset end type. See https://goo.gl/tj7gkX
+* EndType(0): 0=OpenRound,1=ClosedPolygon,2=ClosedLine,3=OpenSquare,4=OpenButt.
+ClipperOffset end type. See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Types/EndType.htm
 
-* MiterLimit(2.0): Miter limit for joint type Miter. See https://goo.gl/K8xX9h
+* MiterLimit(2.0): Miter limit for joint type Miter. See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Classes/ClipperOffset/Properties/MiterLimit.htm
 
-* RoundPreceision(0.0): Round joint precision. If =0, it defaults to Accuracy. 
-See https://goo.gl/4odfQh
+* RoundPreceision(0.0): Round joint precision. If =0, it defaults to Accuracy.
+See http://www.angusj.com/delphi/clipper/documentation/Docs/Units/ClipperLib/Classes/ClipperOffset/Properties/ArcTolerance.htm
 
 * PocketMode(0): 0=None,1=ZigZag,2=Offset,3=Spiral,4=ZigZagOffset,5=Line,6=Grid,7=Triangle. Selects the pocket toolpath pattern
 

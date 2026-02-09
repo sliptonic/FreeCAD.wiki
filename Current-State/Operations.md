@@ -1,4 +1,8 @@
+[🏠 Home](../Home.md) | [📋 Current State](README.md) | [📖 API Reference](../PathArea-API-Reference.md)
 
+---
+
+# Operations
 
 Operations represent the core of the CAM workbench.  They hold most of the complexity and a majority of the actual source code.  To manage this code and complexity, the operation logic is broken into several logical parts.  The implementation of this abstraction is inconsistent.
 

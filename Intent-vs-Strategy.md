@@ -1,3 +1,7 @@
+[🏠 Home](Home.md) | [📋 Current State](Current-State/README.md) | [📖 API Reference](PathArea-API-Reference.md)
+
+---
+
 # Intent, Strategies, and Operations
 This page is an attempt to disambiguate ideas that are implied by the 'operation' concept in CAM systems like FreeCAD/Path.
 

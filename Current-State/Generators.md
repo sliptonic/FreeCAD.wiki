@@ -1,3 +1,9 @@
+[🏠 Home](../Home.md) | [📋 Current State](README.md) | [📖 API Reference](../PathArea-API-Reference.md)
+
+---
+
+# Generators
+
 ## Generator
 
 Generators are low-level functions that compute the cutting moves for a single target.

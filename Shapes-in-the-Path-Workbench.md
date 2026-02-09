@@ -1,4 +1,8 @@
-# Selection Shape:  
+[🏠 Home](Home.md) | [📋 Current State](Current-State/README.md) | [📖 API Reference](PathArea-API-Reference.md)
+
+---
+
+# Selection Shape:
 The set of geometric elements that the user selects to communicate intent. This is different from the contents of the [SelectionObject](https://wiki.freecadweb.org/Selection_API).  The selectionObject contains the full selection as FreeCAD understands it and here we're only referring to the elements that the user intentionally selected.
 
 # Target Shape:

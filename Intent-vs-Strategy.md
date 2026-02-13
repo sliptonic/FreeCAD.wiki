@@ -20,12 +20,12 @@ Examples:
 * Use a drill to make several circular holes
 * Use a reamer to enlarge a hole
 
-It is the operators job to express their intent by configuring one _or more_ operations
+It is the CAM programmer's job to express their intent by configuring one _or more_ operations
 
 # Operation
 An operation is a discrete unit of work within a job.  It identifies the geometry to be acted on, the tool to use, and the strategy to employ with that tool to accomplish the intent.
 
-If the user has selected several features to be acted on by the operation _eg_ multiple holes to be drilled, then the operation is the aggregation point for those actions.
+If the user has selected several features to be acted on by the operation _e.g._ multiple holes to be drilled, then the operation is the aggregation point for those actions.
 
 
 ## Strategy / Path Generator
@@ -36,7 +36,7 @@ It takes as input:
 2. Input Geometry
 3. configuration settings
 
-It returns one or more Path Blocks. A Block is a set of Path Commands which must be processed as a unit and cannot be further decomposed. A blocks returned from a generator must be processed in the order that they were returned but may be interleaved with blocks from other runs from the generator (or even other operations).
+It returns one or more Path Blocks. A Block is a set of Path Commands which must be processed as a unit and cannot be further decomposed. The commands in a block returned from a generator must be processed in the order that they were returned but may be interleaved with blocks from other runs from the generator (or even other operations).
 
 A user should be free to change strategy to produce a different(valid) toolpath but the change should not invalidate any of those inputs.  e.g.  User may switch from drilling a hole to a helical bore strategy
 
@@ -44,12 +44,12 @@ A strategy or path generator has no user interface independent of the operation.
 
 
 ## Geometry
-Operations work on the model or parts of the model. The user must express which parts ofthe model are to be acted on. It's useful to distinguish several different kinds of geometry. Not all of these are implmented in Path.
+Operations work on the model or parts of the model. The user must express which parts of the model are to be acted on. It's useful to distinguish several different kinds of geometry. Not all of these are implemented in Path.
 
 ### User Selection
 What the user selects from the model to communicate intent
 
-### InputGeometry
+### Input Geometry
 The shape which is the input to the path generator. The BaseGeometry may be either material to remove or material to avoid depending on the operation context.  For example, the BaseGeometry of a pocket will be the material the user wants to remove but the BaseGeometry of a Profile might be the entire model. The input geometry is a _single_ element (solid, face, edge, etc) Operations may contain a _list_ of input geometries but Path Generators will only accept a single _input geometry_.
 
 The BaseGeometry inherently includes:

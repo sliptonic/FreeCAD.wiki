@@ -10,6 +10,7 @@ Understanding the design philosophy and structure:
 - **[Operation Class Hierarchy](Current-State/Operations.md)** - Mermaid diagrams of operation inheritance
 - **[Shape Taxonomy](Shapes-in-the-Path-Workbench.md)** - Spot, Line-Following, Area, Face Decoration geometry types
 - **[Postprocessing Pipeline](Postprocessing.md)** - G-code generation architecture
+- **[[Machines]]** - Representation of physical CNC equipment
 
 ## Developer Guides
 
@@ -17,6 +18,7 @@ Practical guides for extending Path:
 
 - **[Creating Operations](Developing-for-Path.md#creating-operations)** - File checklist, CMakeLists, InitGui registration
 - **[Creating Dressups](Developing-for-Path.md#creating-dressups)** - When and how to create path modifications
+- [[Creating Machines]] - What is shipped with FreeCAD and what is left to the user
 - **[Creating Postprocessors](Developing-for-Path.md#creating-postprocessors)** - Machine-specific G-code generation
 - **[Task Panel Design](TaskPanel-Design.md)** - UI/UX guidelines
 

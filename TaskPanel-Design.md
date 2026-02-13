@@ -17,6 +17,6 @@ Task panels are the UI concept used modal actions requiring user input. Task Pan
 4. If the task panel does _not_ have an apply button, the 3D view should be updated as each property value is changed.  
 
 * Task Panel buttons should reflect the current options based on the state of the task.  
--If no changes have been made, 'ok' and 'Apply' (if used) should be disabled.
-[[Actual update to the 3D should this be on value change or when the field loses focus or left to developer ??]]
+- If no changes have been made, 'ok' and 'Apply' (if used) should be disabled.
+- Actual update to the 3D should this be on value change or when the field loses focus or left to developer ??
 
